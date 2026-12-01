@@ -1,0 +1,193 @@
+{
+  "platform": "Windows 11 26300, Ryzen 7 7840H, Rust 1.94.1 x64 MSVC release",
+  "reference": "661626d0e72f97806550790a98fb87116c9db825",
+  "gui": {
+    "empty": {
+      "first_frame_ms": 159.02839999999998,
+      "input_frame_p95_ms": 17.9106,
+      "scroll_frame_p95_ms": 17.7697,
+      "process_private_first_frame": 80707584,
+      "process_private_after_scroll": 80801792,
+      "process_private_before_window": 1716224,
+      "samples_per_operation": 60,
+      "timing": "winit dispatch through Direct2D EndDraw and DwmFlush"
+    },
+    "million": {
+      "first_frame_ms": 374.0111,
+      "input_frame_p95_ms": 19.3145,
+      "scroll_frame_p95_ms": 18.561,
+      "process_private_first_frame": 178978816,
+      "process_private_after_scroll": 180404224,
+      "process_private_before_window": 1708032,
+      "samples_per_operation": 60,
+      "timing": "winit dispatch through Direct2D EndDraw and DwmFlush"
+    },
+    "long": {
+      "first_frame_ms": 372.6975,
+      "input_frame_p95_ms": 18.4009,
+      "scroll_frame_p95_ms": 18.0744,
+      "process_private_first_frame": 190959616,
+      "process_private_after_scroll": 191614976,
+      "process_private_before_window": 1712128,
+      "samples_per_operation": 60,
+      "timing": "winit dispatch through Direct2D EndDraw and DwmFlush"
+    }
+  },
+  "operations": {
+    "million": {
+      "open": [
+        {
+          "ms": 230.3946,
+          "peak_private_bytes": 218210304
+        },
+        {
+          "ms": 236.1977,
+          "peak_private_bytes": 219594752
+        },
+        {
+          "ms": 218.3613,
+          "peak_private_bytes": 220372992
+        },
+        {
+          "ms": 221.9802,
+          "peak_private_bytes": 220602368
+        },
+        {
+          "ms": 197.17170000000002,
+          "peak_private_bytes": 220311552
+        }
+      ],
+      "after_each_close": [
+        1470464,
+        1900544,
+        2326528,
+        2256896,
+        2482176
+      ],
+      "search": {
+        "ms": 494.8803,
+        "peak_private_bytes": 115347456
+      },
+      "matches": 4,
+      "replace": {
+        "ms": 0.232,
+        "peak_private_bytes": 115347456
+      },
+      "save": {
+        "ms": 121.8917,
+        "peak_private_bytes": 115408896
+      },
+      "undo_verified": true
+    },
+    "long": {
+      "open": [
+        {
+          "ms": 213.4005,
+          "peak_private_bytes": 217645056
+        },
+        {
+          "ms": 223.4206,
+          "peak_private_bytes": 219033600
+        },
+        {
+          "ms": 218.63279999999997,
+          "peak_private_bytes": 220037120
+        },
+        {
+          "ms": 209.46609999999998,
+          "peak_private_bytes": 219365376
+        },
+        {
+          "ms": 209.1461,
+          "peak_private_bytes": 219774976
+        }
+      ],
+      "after_each_close": [
+        2506752,
+        1933312,
+        2326528,
+        2056192,
+        2392064
+      ],
+      "search": {
+        "ms": 503.10869999999994,
+        "peak_private_bytes": 166170624
+      },
+      "matches": 4,
+      "replace": {
+        "ms": 0.18080000000000002,
+        "peak_private_bytes": 115740672
+      },
+      "save": {
+        "ms": 132.27720000000002,
+        "peak_private_bytes": 115798016
+      },
+      "undo_verified": true
+    }
+  },
+  "layout": [
+    {
+      "scene": "editor",
+      "scale": 1.0,
+      "groups": 1,
+      "max_difference_dip": 0.0,
+      "max_difference_physical_px": 0.0
+    },
+    {
+      "scene": "split",
+      "scale": 1.0,
+      "groups": 2,
+      "max_difference_dip": 0.0,
+      "max_difference_physical_px": 0.0
+    },
+    {
+      "scene": "search",
+      "scale": 1.0,
+      "groups": 1,
+      "max_difference_dip": 0.0,
+      "max_difference_physical_px": 0.0
+    },
+    {
+      "scene": "editor",
+      "scale": 1.5,
+      "groups": 1,
+      "max_difference_dip": 0.65625,
+      "max_difference_physical_px": 0.984375
+    },
+    {
+      "scene": "split",
+      "scale": 1.5,
+      "groups": 2,
+      "max_difference_dip": 0.65625,
+      "max_difference_physical_px": 0.984375
+    },
+    {
+      "scene": "search",
+      "scale": 1.5,
+      "groups": 1,
+      "max_difference_dip": 0.65625,
+      "max_difference_physical_px": 0.984375
+    }
+  ],
+  "advancedWrapProcesses": {
+    "lines": 1200,
+    "bytes": 83998,
+    "font": "Segoe UI",
+    "fontSize": 16,
+    "columns": 18,
+    "strategies": {
+      "simple": {
+        "mainPrivateBytes": 66875392,
+        "webviewProcesses": 0,
+        "webviewPrivateBytes": 0,
+        "treePrivateBytes": 66875392
+      },
+      "advanced": {
+        "mainPrivateBytes": 72339456,
+        "webviewProcesses": 6,
+        "webviewPrivateBytes": 156774400,
+        "treePrivateBytes": 229113856
+      }
+    }
+  }
+}

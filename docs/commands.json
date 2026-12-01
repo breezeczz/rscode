@@ -1,0 +1,4437 @@
+{
+  "entrypoints": [
+    "src/vs/editor/editor.all.ts",
+    "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+    "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+    "src/vs/workbench/contrib/files/browser/files.contribution.ts",
+    "src/vs/workbench/contrib/search/browser/search.contribution.ts",
+    "src/vs/workbench/contrib/output/browser/output.contribution.ts",
+    "src/vs/workbench/browser/actions/layoutActions.ts"
+  ],
+  "commands": [
+    {
+      "id": "_executeCodeActionProvider",
+      "source": "src/vs/editor/contrib/codeAction/browser/codeAction.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeCodeLensProvider",
+      "source": "src/vs/editor/contrib/codelens/browser/codelens.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeColorPresentationProvider",
+      "source": "src/vs/editor/contrib/colorPicker/browser/colorPickerContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeCompletionItemProvider",
+      "source": "src/vs/editor/contrib/suggest/browser/suggest.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeDeclarationProvider",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeDeclarationProvider_recursive",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeDefinitionProvider",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeDefinitionProvider_recursive",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeDocumentColorProvider",
+      "source": "src/vs/editor/contrib/colorPicker/browser/colorPickerContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeDocumentHighlights",
+      "source": "src/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeDocumentRenameProvider",
+      "source": "src/vs/editor/contrib/rename/browser/rename.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeDocumentSymbolProvider",
+      "source": "src/vs/editor/contrib/documentSymbols/browser/documentSymbols.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeFoldingRangeProvider",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeFormatDocumentProvider",
+      "source": "src/vs/editor/contrib/format/browser/format.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeFormatOnTypeProvider",
+      "source": "src/vs/editor/contrib/format/browser/format.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeFormatRangeProvider",
+      "source": "src/vs/editor/contrib/format/browser/format.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeHoverProvider",
+      "source": "src/vs/editor/contrib/hover/browser/getHover.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeHoverProvider_recursive",
+      "source": "src/vs/editor/contrib/hover/browser/getHover.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeImplementationProvider",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeImplementationProvider_recursive",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeInlayHintProvider",
+      "source": "src/vs/editor/contrib/inlayHints/browser/inlayHintsController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeLinkProvider",
+      "source": "src/vs/editor/contrib/links/browser/getLinks.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeLinkedEditingProvider",
+      "source": "src/vs/editor/contrib/linkedEditing/browser/linkedEditing.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executePrepareRename",
+      "source": "src/vs/editor/contrib/rename/browser/rename.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeReferenceProvider",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeReferenceProvider_recursive",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeSelectionRangeProvider",
+      "source": "src/vs/editor/contrib/smartSelect/browser/smartSelect.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeSignatureHelpProvider",
+      "source": "src/vs/editor/contrib/parameterHints/browser/provideSignatureHelp.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeStructuralDiffProvider",
+      "source": "src/vs/editor/contrib/structuralDiff/common/structuralDiff.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeTypeDefinitionProvider",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeTypeDefinitionProvider_recursive",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_executeWorkspaceSymbolProvider",
+      "source": "src/vs/workbench/contrib/search/browser/search.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_files.newWindow",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_files.pickFolderAndOpen",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_files.windowOpen",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_lastCursorMoveToSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_lineSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_lineSelectDrag",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_moveTo",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_moveToSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_notebook.selectKernel",
+      "source": "src/vs/workbench/contrib/notebook/browser/viewParts/notebookKernelView.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_provideDocumentRangeSemanticTokens",
+      "source": "src/vs/editor/contrib/semanticTokens/common/getSemanticTokens.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_provideDocumentRangeSemanticTokensLegend",
+      "source": "src/vs/editor/contrib/semanticTokens/common/getSemanticTokens.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_provideDocumentSemanticTokens",
+      "source": "src/vs/editor/contrib/semanticTokens/common/getSemanticTokens.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_provideDocumentSemanticTokensLegend",
+      "source": "src/vs/editor/contrib/semanticTokens/common/getSemanticTokens.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_snippet.markAsUsed",
+      "source": "src/vs/workbench/contrib/snippets/browser/snippetCompletionProvider.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_wordSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_wordSelectDrag",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.addToRecentlyOpened",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.changes",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.diff",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.editor.configureDefaultEditor",
+      "source": "src/vs/workbench/services/editor/browser/openWithEditorPicker.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.getRecentlyOpened",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.getUntitledDocumentId",
+      "source": "src/vs/workbench/contrib/files/browser/files.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.open",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.openMultiDiffEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.openWith",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.pickWorkspaceFolder",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "_workbench.removeFromRecentlyOpened",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "acceptAlternativeSelectedSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "acceptRenameInput",
+      "source": "src/vs/editor/contrib/rename/browser/rename.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "acceptRenameInputWithPreview",
+      "source": "src/vs/editor/contrib/rename/browser/rename.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "acceptSelectedCodeAction",
+      "source": "src/vs/platform/actionWidget/browser/actionWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "acceptSelectedSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "acceptSelectedSuggestionOnEnter",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "acceptSnippet",
+      "source": "src/vs/editor/contrib/snippet/browser/snippetController2.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "actions.find",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "actions.findWithSelection",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "addCursorsAtSearchResults",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "addRootFolder",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.copyPath",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.focus",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.focusAndSelect",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.focusNext",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.focusNextWithPicker",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.focusPrevious",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.focusPreviousWithPicker",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.revealFocused",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.revealFocusedFromTreeAside",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.selectEditor",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.selectFocused",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.toggle",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "breadcrumbs.toggleToOn",
+      "source": "src/vs/workbench/browser/parts/editor/breadcrumbsControl.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "cancelLinkedEditingInput",
+      "source": "src/vs/editor/contrib/linkedEditing/browser/linkedEditing.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "cancelRenameInput",
+      "source": "src/vs/editor/contrib/rename/browser/rename.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "cancelSelection",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "clearFilterCodeActionWidget",
+      "source": "src/vs/platform/actionWidget/browser/actionWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "closeFindWidget",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "closeMarkersNavigation",
+      "source": "src/vs/editor/contrib/gotoError/browser/gotoError.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "closeParameterHints",
+      "source": "src/vs/editor/contrib/parameterHints/browser/parameterHints.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "closeReferenceSearch",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "closeReferenceSearchEditor",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "closeReplaceInFilesWidget",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "codelens.showLensesInCurrentLine",
+      "source": "src/vs/editor/contrib/codelens/browser/codelensController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "collapseSectionCodeAction",
+      "source": "src/vs/platform/actionWidget/browser/actionWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "columnSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "compareFiles",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "compareSelected",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "compositionEnd",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "compositionStart",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "compositionType",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "copyActiveEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "copyFilePath",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "copyRelativeFilePath",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "createCursor",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "cursorBottom",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorBottomSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorColumnSelectDown",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorColumnSelectLeft",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorColumnSelectPageDown",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorColumnSelectPageUp",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorColumnSelectRight",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorColumnSelectUp",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorDown",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorDownSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorEnd",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorEndSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorHome",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorHomeSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorLeft",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorLeftSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorLineEnd",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorLineEndSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorLineStart",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorLineStartSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorMove",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "cursorPageDown",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorPageDownSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorPageUp",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorPageUpSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorRedo",
+      "source": "src/vs/editor/contrib/cursorUndo/browser/cursorUndo.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "cursorRight",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorRightSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorTop",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorTopSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorUndo",
+      "source": "src/vs/editor/contrib/cursorUndo/browser/cursorUndo.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "cursorUp",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorUpSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordAccessibilityLeft",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordAccessibilityLeftSelect",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordAccessibilityRight",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordAccessibilityRightSelect",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordEndLeft",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordEndLeftSelect",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordEndRight",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordEndRightSelect",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordLeft",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordLeftSelect",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordPartLeft",
+      "source": "src/vs/editor/contrib/wordPartOperations/browser/wordPartOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordPartLeftSelect",
+      "source": "src/vs/editor/contrib/wordPartOperations/browser/wordPartOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordPartRight",
+      "source": "src/vs/editor/contrib/wordPartOperations/browser/wordPartOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordPartRightSelect",
+      "source": "src/vs/editor/contrib/wordPartOperations/browser/wordPartOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordPartStartLeft",
+      "source": "src/vs/editor/contrib/wordPartOperations/browser/wordPartOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordPartStartLeftSelect",
+      "source": "src/vs/editor/contrib/wordPartOperations/browser/wordPartOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordRight",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordRightSelect",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordStartLeft",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordStartLeftSelect",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordStartRight",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cursorWordStartRightSelect",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "cut",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "default:compositionEnd",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "default:compositionStart",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "default:compositionType",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "default:cut",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "default:paste",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "default:redo",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "default:replacePreviousChar",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "default:type",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "default:undo",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "deleteAllLeft",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteAllRight",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteFile",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "deleteInsideWord",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteLeft",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteRight",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteWordEndLeft",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteWordEndRight",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteWordLeft",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteWordPartLeft",
+      "source": "src/vs/editor/contrib/wordPartOperations/browser/wordPartOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteWordPartRight",
+      "source": "src/vs/editor/contrib/wordPartOperations/browser/wordPartOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteWordRight",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteWordStartLeft",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "deleteWordStartRight",
+      "source": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "diffEditor.collapseAllUnchangedRegions",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.exitCompareMove",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.revert",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.setViewMode.automatic",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.setViewMode.inline",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.setViewMode.sideBySide",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.showAllUnchangedRegions",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.switchSide",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.toggleCollapseUnchangedRegions",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.toggleShowMovedCodeBlocks",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.toggleUseInlineViewWhenSpaceIsLimited",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "diffEditor.viewMode.inlineTemporary",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.accessibleDiffViewer.next",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.accessibleDiffViewer.prev",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.addCommentLine",
+      "source": "src/vs/editor/contrib/comment/browser/comment.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.addCursorsToBottom",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.addCursorsToTop",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.addSelectionToNextFindMatch",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.addSelectionToPreviousFindMatch",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.autoFix",
+      "source": "src/vs/editor/contrib/codeAction/browser/codeActionContributions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.blockComment",
+      "source": "src/vs/editor/contrib/comment/browser/comment.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.cancelSelectionAnchor",
+      "source": "src/vs/editor/contrib/anchorSelect/browser/anchorSelect.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.changeAll",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.changeTabDisplaySize",
+      "source": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.clipboardCopyAction",
+      "source": "src/vs/editor/contrib/clipboard/browser/clipboard.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.clipboardCopyWithSyntaxHighlightingAction",
+      "source": "src/vs/editor/contrib/clipboard/browser/clipboard.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.clipboardCutAction",
+      "source": "src/vs/editor/contrib/clipboard/browser/clipboard.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.codeAction",
+      "source": "src/vs/editor/contrib/codeAction/browser/codeActionContributions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.commentLine",
+      "source": "src/vs/editor/contrib/comment/browser/comment.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.copyLinesDownAction",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.copyLinesUpAction",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.debugEditorGpuRenderer",
+      "source": "src/vs/editor/contrib/gpu/browser/gpuActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.decreaseHoverVerbosityLevel",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.deleteLines",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.detectIndentation",
+      "source": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.diffReview.next",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.diffReview.prev",
+      "source": "src/vs/editor/browser/widget/diffEditor/diffEditor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.duplicateSelection",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.findReferences",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.fixAll",
+      "source": "src/vs/editor/contrib/codeAction/browser/codeActionContributions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.focusNextCursor",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.focusPreviousCursor",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.focusStickyScroll",
+      "source": "src/vs/editor/contrib/stickyScroll/browser/stickyScrollContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.fontZoomIn",
+      "source": "src/vs/editor/contrib/fontZoom/browser/fontZoom.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.fontZoomOut",
+      "source": "src/vs/editor/contrib/fontZoom/browser/fontZoom.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.fontZoomReset",
+      "source": "src/vs/editor/contrib/fontZoom/browser/fontZoom.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.forceRetokenize",
+      "source": "src/vs/editor/contrib/tokenization/browser/tokenization.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.format",
+      "source": "src/vs/editor/contrib/format/browser/formatActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.formatDocument",
+      "source": "src/vs/editor/contrib/format/browser/formatActions.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.formatSelection",
+      "source": "src/vs/editor/contrib/format/browser/formatActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.goToBottomHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.goToDeclaration",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.goToFocusedStickyScrollLine",
+      "source": "src/vs/editor/contrib/stickyScroll/browser/stickyScrollContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.goToImplementation",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.goToLocations",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.goToMatchFindAction",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.goToReferences",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.goToSelectionAnchor",
+      "source": "src/vs/editor/contrib/anchorSelect/browser/anchorSelect.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.goToTopHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.goToTypeDefinition",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.hideColorPicker",
+      "source": "src/vs/editor/contrib/colorPicker/browser/colorPickerContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.hideHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.hideLongLineWarningHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inPlaceReplace.down",
+      "source": "src/vs/editor/contrib/inPlaceReplace/browser/inPlaceReplace.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.inPlaceReplace.up",
+      "source": "src/vs/editor/contrib/inPlaceReplace/browser/inPlaceReplace.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.increaseHoverVerbosityLevel",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.indentLines",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.indentUsingSpaces",
+      "source": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.indentUsingTabs",
+      "source": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.indentationToSpaces",
+      "source": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.indentationToTabs",
+      "source": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.inlineSuggest.acceptNextLine",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.acceptNextWord",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.cancelSnooze",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.commit",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.commitAlternativeAction",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.dev.extractRepro",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.hide",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.jump",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.showNext",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.showPrevious",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.snooze",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.toggleAlwaysShowToolbar",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.toggleShowCollapsed",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.inlineSuggest.trigger",
+      "source": "src/vs/editor/contrib/inlineCompletions/browser/inlineCompletions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.insertColorWithStandaloneColorPicker",
+      "source": "src/vs/editor/contrib/colorPicker/browser/colorPickerContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.insertCursorAbove",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.insertCursorAtEndOfEachLineSelected",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.insertCursorBelow",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.insertFinalNewLine",
+      "source": "src/vs/editor/contrib/insertFinalNewLine/browser/insertFinalNewLine.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.insertLineAfter",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.insertLineBefore",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.joinLines",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.jumpToBracket",
+      "source": "src/vs/editor/contrib/bracketMatching/browser/bracketMatching.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.linkedEditing",
+      "source": "src/vs/editor/contrib/linkedEditing/browser/linkedEditing.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.marker.next",
+      "source": "src/vs/editor/contrib/gotoError/browser/gotoError.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.marker.nextInFiles",
+      "source": "src/vs/editor/contrib/gotoError/browser/gotoError.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.marker.prev",
+      "source": "src/vs/editor/contrib/gotoError/browser/gotoError.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.marker.prevInFiles",
+      "source": "src/vs/editor/contrib/gotoError/browser/gotoError.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.moveCarretLeftAction",
+      "source": "src/vs/editor/contrib/caretOperations/browser/caretOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.moveCarretRightAction",
+      "source": "src/vs/editor/contrib/caretOperations/browser/caretOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.moveLinesDownAction",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.moveLinesUpAction",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.moveSelectionToNextFindMatch",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.moveSelectionToPreviousFindMatch",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.nextMatchFindAction",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.nextSelectionMatchFindAction",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.openDeclarationToTheSide",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.openLink",
+      "source": "src/vs/editor/contrib/links/browser/links.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.organizeImports",
+      "source": "src/vs/editor/contrib/codeAction/browser/codeActionContributions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.outdentLines",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.pageDownHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.pageUpHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.pasteAs",
+      "source": "src/vs/editor/contrib/dropOrPasteInto/browser/copyPasteContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.pasteAsText",
+      "source": "src/vs/editor/contrib/dropOrPasteInto/browser/copyPasteContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.peekDeclaration",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.peekDefinition",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.peekImplementation",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.peekLocations",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.peekTypeDefinition",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.previewDeclaration",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.previousMatchFindAction",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.previousSelectionMatchFindAction",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.quickFix",
+      "source": "src/vs/editor/contrib/codeAction/browser/codeActionContributions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.refactor",
+      "source": "src/vs/editor/contrib/codeAction/browser/codeActionContributions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.referenceSearch.trigger",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.reindentlines",
+      "source": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.reindentselectedlines",
+      "source": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.removeBrackets",
+      "source": "src/vs/editor/contrib/bracketMatching/browser/bracketMatching.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.removeCommentLine",
+      "source": "src/vs/editor/contrib/comment/browser/comment.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.removeDuplicateLines",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.rename",
+      "source": "src/vs/editor/contrib/rename/browser/rename.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.replaceAll",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.replaceOne",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.resetSuggestSize",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.revealDeclaration",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.revealDefinition",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.revealDefinitionAside",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.reverseLines",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.scrollDownHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.scrollLeftHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.scrollRightHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.scrollUpHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.selectAll",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.selectAllMatches",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.selectEditor",
+      "source": "src/vs/editor/contrib/stickyScroll/browser/stickyScrollContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.selectFromAnchorToCursor",
+      "source": "src/vs/editor/contrib/anchorSelect/browser/anchorSelect.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.selectHighlights",
+      "source": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.selectNextStickyScrollLine",
+      "source": "src/vs/editor/contrib/stickyScroll/browser/stickyScrollContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.selectPreviousStickyScrollLine",
+      "source": "src/vs/editor/contrib/stickyScroll/browser/stickyScrollContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.selectToBracket",
+      "source": "src/vs/editor/contrib/bracketMatching/browser/bracketMatching.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.setSelectionAnchor",
+      "source": "src/vs/editor/contrib/anchorSelect/browser/anchorSelect.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.showContextMenu",
+      "source": "src/vs/editor/contrib/contextmenu/browser/contextmenu.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.showDefinitionPreviewHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.showHover",
+      "source": "src/vs/editor/contrib/hover/browser/hoverContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.showOrFocusStandaloneColorPicker",
+      "source": "src/vs/editor/contrib/colorPicker/browser/colorPickerContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.showReferences",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/goToCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.smartSelect.expand",
+      "source": "src/vs/editor/contrib/smartSelect/browser/smartSelect.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.smartSelect.grow",
+      "source": "src/vs/editor/contrib/smartSelect/browser/smartSelect.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.smartSelect.shrink",
+      "source": "src/vs/editor/contrib/smartSelect/browser/smartSelect.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.sortLinesAscending",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.sortLinesDescending",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.sourceAction",
+      "source": "src/vs/editor/contrib/codeAction/browser/codeActionContributions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.startFindReplaceAction",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.toggleStickyScroll",
+      "source": "src/vs/editor/contrib/stickyScroll/browser/stickyScrollContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.toggleTabFocusMode",
+      "source": "src/vs/editor/contrib/toggleTabFocusMode/browser/toggleTabFocusMode.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.toggleWordWrap",
+      "source": "src/vs/workbench/contrib/codeEditor/browser/toggleWordWrap.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.transformToCamelcase",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.transformToKebabcase",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.transformToLowercase",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.transformToPascalcase",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.transformToSnakecase",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.transformToTitlecase",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.transformToUppercase",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.transpose",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.transposeLetters",
+      "source": "src/vs/editor/contrib/caretOperations/browser/transpose.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.triggerParameterHints",
+      "source": "src/vs/editor/contrib/parameterHints/browser/parameterHints.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.triggerSuggest",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.trimTrailingWhitespace",
+      "source": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.action.unicodeHighlight.disableHighlightingOfAmbiguousCharacters",
+      "source": "src/vs/editor/contrib/unicodeHighlighter/browser/unicodeHighlighter.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.unicodeHighlight.disableHighlightingOfInvisibleCharacters",
+      "source": "src/vs/editor/contrib/unicodeHighlighter/browser/unicodeHighlighter.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.unicodeHighlight.disableHighlightingOfNonBasicAsciiCharacters",
+      "source": "src/vs/editor/contrib/unicodeHighlighter/browser/unicodeHighlighter.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.unicodeHighlight.showExcludeOptions",
+      "source": "src/vs/editor/contrib/unicodeHighlighter/browser/unicodeHighlighter.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.wordHighlight.next",
+      "source": "src/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.wordHighlight.prev",
+      "source": "src/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.action.wordHighlight.trigger",
+      "source": "src/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.actions.findWithArgs",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.cancelOperation",
+      "source": "src/vs/editor/contrib/editorState/browser/keybindingCancellation.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.changeDropType",
+      "source": "src/vs/editor/contrib/dropOrPasteInto/browser/dropIntoEditorContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.changePasteType",
+      "source": "src/vs/editor/contrib/dropOrPasteInto/browser/copyPasteContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.createFoldingRangeFromSelection",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.fold",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldAll",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldAllBlockComments",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldAllExcept",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldAllMarkerRegions",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldLevel1",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldLevel2",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldLevel3",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldLevel4",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldLevel5",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldLevel6",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldLevel7",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.foldRecursively",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.gotoNextFold",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.gotoNextSymbolFromResult",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/symbolNavigation.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.gotoNextSymbolFromResult.cancel",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/symbolNavigation.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.gotoParentFold",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.gotoPreviousFold",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.hideDropWidget",
+      "source": "src/vs/editor/contrib/dropOrPasteInto/browser/dropIntoEditorContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.hidePasteWidget",
+      "source": "src/vs/editor/contrib/dropOrPasteInto/browser/copyPasteContribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "editor.removeManualFoldingRanges",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.toggleFold",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.toggleFoldRecursively",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.toggleImportFold",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.unfold",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.unfoldAll",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.unfoldAllExcept",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.unfoldAllMarkerRegions",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editor.unfoldRecursively",
+      "source": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "editorScroll",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "expandLineSelection",
+      "source": "src/vs/editor/contrib/lineSelection/browser/lineSelection.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "expandSectionCodeAction",
+      "source": "src/vs/platform/actionWidget/browser/actionWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "explorer.download",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "explorer.newFile",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "explorer.newFolder",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "explorer.openAndPassFocus",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "explorer.openToSide",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "explorer.openWith",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "explorer.upload",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "filesExplorer.cancelCut",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "filesExplorer.copy",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "filesExplorer.cut",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "filesExplorer.findInFolder",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsFind.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "filesExplorer.findInWorkspace",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsFind.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "filesExplorer.openFilePreserveFocus",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "filesExplorer.paste",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "firstCompressedFolder",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "focusAndAcceptSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "focusNextRenameSuggestion",
+      "source": "src/vs/editor/contrib/rename/browser/rename.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "focusPreviousRenameSuggestion",
+      "source": "src/vs/editor/contrib/rename/browser/rename.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "focusSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "goToNextReference",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "goToNextReferenceFromEmbeddedEditor",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "goToPreviousReference",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "goToPreviousReferenceFromEmbeddedEditor",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "hideCodeActionWidget",
+      "source": "src/vs/platform/actionWidget/browser/actionWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "hideSuggestWidget",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "history.showNext",
+      "source": "src/vs/platform/history/browser/contextScopedHistoryWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "history.showPrevious",
+      "source": "src/vs/platform/history/browser/contextScopedHistoryWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "insertBestCompletion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "insertNextSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "insertPrevSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "insertSnippet",
+      "source": "src/vs/workbench/contrib/snippets/browser/tabCompletion.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "jumpToNextSnippetPlaceholder",
+      "source": "src/vs/editor/contrib/snippet/browser/snippetController2.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "jumpToPrevSnippetPlaceholder",
+      "source": "src/vs/editor/contrib/snippet/browser/snippetController2.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "lastCompressedFolder",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "lastCursorLineSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "lastCursorLineSelectDrag",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "lastCursorWordSelect",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "layoutEditorGroups",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "leaveEditorMessage",
+      "source": "src/vs/editor/contrib/message/browser/messageController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "leaveSnippet",
+      "source": "src/vs/editor/contrib/snippet/browser/snippetController2.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "lineBreakInsert",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "moveActiveEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "moveFileToTrash",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "nextCompressedFolder",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "noop",
+      "source": null,
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.cell.toggleLineNumbers",
+      "source": "src/vs/workbench/contrib/notebook/browser/view/cellParts/cellEditorOptions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.cellOuput.showEmptyOutputs",
+      "source": "src/vs/workbench/contrib/notebook/browser/controller/cellOutputActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.cellOutput.copy",
+      "source": "src/vs/workbench/contrib/notebook/browser/controller/cellOutputActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.cellOutput.openInOutputPreview",
+      "source": "src/vs/workbench/contrib/notebook/browser/controller/cellOutputActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.cellOutput.openInTextEditor",
+      "source": "src/vs/workbench/contrib/notebook/browser/controller/cellOutputActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.cellOutput.saveImage",
+      "source": "src/vs/workbench/contrib/notebook/browser/controller/cellOutputActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.developer.addViewZones",
+      "source": "src/vs/workbench/contrib/notebook/browser/viewParts/notebookViewZones.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.fold",
+      "source": "src/vs/workbench/contrib/notebook/browser/controller/foldingController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.toggleLineNumbers",
+      "source": "src/vs/workbench/contrib/notebook/browser/view/cellParts/cellEditorOptions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "notebook.unfold",
+      "source": "src/vs/workbench/contrib/notebook/browser/controller/foldingController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "openEditors.closeAll",
+      "source": "src/vs/workbench/contrib/files/browser/views/openEditorsView.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "openEditors.newUntitledFile",
+      "source": "src/vs/workbench/contrib/files/browser/views/openEditorsView.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "openReference",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "openReferenceToSide",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "outdent",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "paste",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "previewSelectedCodeAction",
+      "source": "src/vs/platform/actionWidget/browser/actionWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "previousCompressedFolder",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "redo",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "removeRootFolder",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "removeSecondaryCursors",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "renameFile",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "reopenActiveEditorWith",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "replacePreviousChar",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "revealInExplorer",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "revealLine",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "revealReference",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "saveAll",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "scrollEditorBottom",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "scrollEditorTop",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "scrollLeft",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "scrollLineDown",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "scrollLineUp",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "scrollPageDown",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "scrollPageUp",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "scrollRight",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.cancel",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTopBar.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.clearHistory",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTopBar.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.clearSearchResults",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTopBar.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.collapseSearchResults",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTopBar.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.copyAll",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsCopy.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.copyMatch",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsCopy.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.copyPath",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsCopy.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.excludeFileTypeFromSearch",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsFind.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.excludeFromSearch",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsFind.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.expandRecursively",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsFind.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.expandSearchResults",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTopBar.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.focusNextSearchResult",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.focusPreviousSearchResult",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.focusSearchFromResults",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.focusSearchList",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.getSearchResults",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsCopy.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.includeFileTypeInSearch",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsFind.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.openResult",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.openResultToSide",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.refreshSearchResults",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTopBar.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.remove",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsRemoveReplace.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.replace",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsRemoveReplace.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.replaceAll",
+      "source": "src/vs/workbench/contrib/search/browser/searchWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.replaceAllInFile",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsRemoveReplace.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.replaceAllInFolder",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsRemoveReplace.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.restrictSearchToFolder",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsFind.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.revealInSideBar",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsFind.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.searchWithAI",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTopBar.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.viewAsList",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTopBar.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.action.viewAsTree",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTopBar.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.focus.nextInputBox",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "search.focus.previousInputBox",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "selectFirstSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "selectForCompare",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "selectLastSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "selectNextCodeAction",
+      "source": "src/vs/platform/actionWidget/browser/actionWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "selectNextPageSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "selectNextSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "selectPrevCodeAction",
+      "source": "src/vs/platform/actionWidget/browser/actionWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "selectPrevPageSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "selectPrevSuggestion",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "setRootFolder",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "setSelection",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "showNextParameterHint",
+      "source": "src/vs/editor/contrib/parameterHints/browser/parameterHints.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "showPrevParameterHint",
+      "source": "src/vs/editor/contrib/parameterHints/browser/parameterHints.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "suggestWidgetCopy",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "tab",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "toggle.diff.ignoreTrimWhitespace",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "toggle.diff.renderSideBySide",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "toggleExplainMode",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "toggleFindCaseSensitive",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "toggleFindInSelection",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "toggleFindRegex",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "toggleFindWholeWord",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "togglePeekWidgetFocus",
+      "source": "src/vs/editor/contrib/gotoSymbol/browser/peek/referencesController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "togglePreserveCase",
+      "source": "src/vs/editor/contrib/find/browser/findController.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "toggleSearchCaseSensitive",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "toggleSearchPreserveCase",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "toggleSearchRegex",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "toggleSearchWholeWord",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "toggleSectionCodeAction",
+      "source": "src/vs/platform/actionWidget/browser/actionWidget.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "toggleSuggestionDetails",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "toggleSuggestionFocus",
+      "source": "src/vs/editor/contrib/suggest/browser/suggestController.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "type",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "undo",
+      "source": "src/vs/editor/browser/coreCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "views.moveViewDown",
+      "source": "src/vs/workbench/browser/parts/views/viewPaneContainer.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "views.moveViewLeft",
+      "source": "src/vs/workbench/browser/parts/views/viewPaneContainer.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "views.moveViewRight",
+      "source": "src/vs/workbench/browser/parts/views/viewPaneContainer.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "views.moveViewUp",
+      "source": "src/vs/workbench/browser/parts/views/viewPaneContainer.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "vscode.changes",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "vscode.diff",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "vscode.getEditorLayout",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "vscode.moveViews",
+      "source": "src/vs/workbench/browser/parts/views/viewPaneContainer.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "vscode.newWindow",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "vscode.open",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "vscode.openFolder",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "vscode.removeFromRecentlyOpened",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "vscode.setEditorLayout",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "widgetNavigation.focusNext",
+      "source": "src/vs/workbench/browser/actions/widgetNavigationCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "widgetNavigation.focusPrevious",
+      "source": "src/vs/workbench/browser/actions/widgetNavigationCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.addRootFolder",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.alignPanelCenter",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.alignPanelJustify",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.alignPanelLeft",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.alignPanelRight",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.alignQuickInputCenter",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.alignQuickInputTop",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.blur",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.chat.editToolApproval",
+      "source": "src/vs/workbench/contrib/chat/browser/actions/chatActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.chat.toggleDefaultVisibility",
+      "source": "src/vs/workbench/contrib/chat/browser/actions/chatActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.clearEditorHistory",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.clearEditorHistoryWithoutConfirm",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.clearRecentFiles",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeActiveEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.closeActivePinnedEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.closeAllEditors",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeAllGroups",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeAuxiliaryBar",
+      "source": "src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeEditorInAllGroups",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeEditorsAndGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeEditorsInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.closeEditorsInOtherGroups",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeEditorsToTheLeft",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeEditorsToTheRight",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.closeFolder",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeModalEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeOtherEditors",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.closePanel",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.closeUnmodifiedEditors",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.compareEditor.focusOtherSide",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.compareEditor.focusPrimarySide",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.compareEditor.focusSecondarySide",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.compareEditor.nextChange",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.compareEditor.openSide",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.compareEditor.previousChange",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.compareEditor.swapSides",
+      "source": "src/vs/workbench/browser/parts/editor/diffEditorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.configureEditor",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.configureEditorTabs",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.copyEditorGroupToNewWindow",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.copyEditorToNewWindow",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.customizeLayout",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.decreaseViewHeight",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.decreaseViewSize",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.decreaseViewWidth",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.duplicateActiveEditorGroupDown",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.duplicateActiveEditorGroupLeft",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.duplicateActiveEditorGroupRight",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.duplicateActiveEditorGroupUp",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.duplicateWorkspaceInNewWindow",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editor.changeEOL",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.editor.changeEncoding",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.editor.changeLanguageMode",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.editorActionsDefault",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorActionsTitleBar",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorDictation.start",
+      "source": "src/vs/workbench/contrib/codeEditor/browser/dictation/editorDictation.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorDictation.stop",
+      "source": "src/vs/workbench/contrib/codeEditor/browser/dictation/editorDictation.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorLayoutSingle",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorLayoutThreeColumns",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorLayoutThreeRows",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorLayoutTwoByTwoGrid",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorLayoutTwoColumns",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorLayoutTwoColumnsBottom",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorLayoutTwoRows",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.editorLayoutTwoRowsRight",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.evenEditorWidths",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.copyPathOfActiveFile",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.newFile",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.newMarkdownDocumentFromNewTabButton",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.newUntitledFile",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.files.newUntitledFileFromNewTabButton",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.openFile",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.files.openFileFolder",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.openFileFolderInNewWindow",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.openFileInNewWindow",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.openFolder",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.files.openFolderInNewWindow",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.openFolderViaWorkspace",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.resetActiveEditorReadonlyInSession",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.revert",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.save",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.files.saveAll",
+      "source": "src/vs/workbench/contrib/files/browser/views/openEditorsView.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.saveAs",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.files.saveFiles",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.files.saveWithoutFormatting",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.files.setActiveEditorReadonlyInSession",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.setActiveEditorWriteableInSession",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.showOpenedFileInNewWindow",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.files.toggleActiveEditorReadonlyInSession",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.findInFiles",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsFind.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.firstEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.focusAboveGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusAboveGroupWithoutWrap",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusActiveEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusAuxiliaryBar",
+      "source": "src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusBelowGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusBelowGroupWithoutWrap",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusEighthEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusFifthEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusFirstEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusFirstSideEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusFourthEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusLastEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusLeftGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusLeftGroupWithoutWrap",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusNextGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusOtherSideEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusPanel",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusPreviousGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusRightGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusRightGroupWithoutWrap",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusSecondEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusSecondSideEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusSeventhEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusSixthEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.focusThirdEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.gotoSymbol",
+      "source": "src/vs/workbench/contrib/codeEditor/browser/quickaccess/gotoSymbolQuickAccess.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.hideEditorActions",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.hideEditorAreaForChat",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.hideEditorTabs",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.increaseViewHeight",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.increaseViewSize",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.increaseViewWidth",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.joinAllGroups",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.joinEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.joinTwoGroups",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.keepEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.lastEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.lockEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.maximizeAuxiliaryBar",
+      "source": "src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.maximizeEditorHideSidebar",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.minimizeOtherEditors",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.minimizeOtherEditorsHideSidebar",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveActiveEditorGroupDown",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveActiveEditorGroupLeft",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveActiveEditorGroupRight",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveActiveEditorGroupUp",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorGroupToNewWindow",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorIntoNewPartAbove",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorIntoNewPartBelow",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorIntoNewPartLeft",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorIntoNewPartRight",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorLeftInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.moveEditorRightInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.moveEditorToAboveGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToBelowGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToEnd",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.moveEditorToFirstGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToLastGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToLeftGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToNewWindow",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToNextGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToPart",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToPreviousGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToRightGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveEditorToStart",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.moveFocusedView",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveModalEditorToMain",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveModalEditorToWindow",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.movePanelToSecondarySideBar",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.movePanelToSidePanel",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.movePartDown",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.movePartLeft",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.movePartRight",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.movePartUp",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveSecondarySideBarToPanel",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveSideBarLeft",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveSideBarRight",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveSidePanelToPanel",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.moveView",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateBack",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateBackInEditLocations",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateBackInNavigationLocations",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateEditorGroups",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateForward",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateForwardInEditLocations",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateForwardInNavigationLocations",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateLast",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateModalEditorNext",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateModalEditorPrevious",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigatePreviousInEditLocations",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigatePreviousInNavigationLocations",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateToLastEditLocation",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.navigateToLastNavigationLocation",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.newEmptyEditorWindow",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.newGroupAbove",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.newGroupBelow",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.newGroupLeft",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.newGroupRight",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.newWindow",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.nextAuxiliaryBarView",
+      "source": "src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.nextEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.nextEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.nextPanelView",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex1",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex2",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex3",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex4",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex5",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex6",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex7",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex8",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openEditorAtIndex9",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openNextRecentlyUsedEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openNextRecentlyUsedEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openPreviousEditorFromHistory",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openPreviousRecentlyUsedEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openPreviousRecentlyUsedEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openRecent",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openWorkspace",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openWorkspaceConfigFile",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.openWorkspaceInNewWindow",
+      "source": "src/vs/workbench/browser/actions/workspaceCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.pinEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.positionPanelBottom",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.positionPanelLeft",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.positionPanelRight",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.positionPanelTop",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.previousAuxiliaryBarView",
+      "source": "src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.previousEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.previousEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.previousPanelView",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickOpenLeastRecentlyUsedEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickOpenLeastRecentlyUsedEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickOpenNavigateNextInEditorPicker",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickOpenNavigateNextInRecentFilesPicker",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickOpenNavigatePreviousInEditorPicker",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickOpenNavigatePreviousInRecentFilesPicker",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickOpenPreviousRecentlyUsedEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickOpenPreviousRecentlyUsedEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickOpenRecent",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.quickTextSearch",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsTextQuickAccess.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.reloadWindow",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.removeRootFolder",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.reopenClosedEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.reopenTextEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.reopenWithEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.replaceInFiles",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.resetFocusedViewLocation",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.resetViewLocations",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.restoreAuxiliaryBar",
+      "source": "src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.restoreEditorsToMainWindow",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.revertAndCloseActiveEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.saveWorkspaceAs",
+      "source": "src/vs/workbench/browser/actions/workspaceActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.search.toggleQueryDetails",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.showAboutDialog",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.showAllEditors",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.showAllEditorsByMostRecentlyUsed",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.showAllSymbols",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsSymbol.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.showEditorActions",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.showEditorTab",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.showEditorsInActiveGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.showEditorsInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.showMultipleEditorTabs",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.splitEditorDown",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.splitEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorLeft",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.splitEditorOrthogonal",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorRight",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorToAboveGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorToBelowGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorToFirstGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorToLastGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorToLeftGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorToNextGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorToPreviousGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorToRightGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.splitEditorUp",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.toggleAutoSave",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleAuxiliaryBar",
+      "source": "src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleCenteredLayout",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleConfirmBeforeClose",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleEditorGroupLayout",
+      "source": "src/vs/workbench/contrib/files/browser/views/openEditorsView.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleEditorGroupLock",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.toggleEditorType",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleEditorVisibility",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleEditorWidths",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleFullScreen",
+      "source": "src/vs/workbench/browser/actions/windowActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleKeepEditors",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.toggleMaximizeEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleMaximizedAuxiliaryBar",
+      "source": "src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleMaximizedPanel",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleMenuBar",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleModalEditorMaximized",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleModalEditorSidebar",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.togglePanel",
+      "source": "src/vs/workbench/browser/parts/panel/panelActions.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.toggleSearchOnType",
+      "source": "src/vs/workbench/contrib/search/browser/searchActionsNav.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleSeparatePinnedEditorTabs",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleSidebarPosition",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleSidebarVisibility",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.toggleSplitEditorInGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleSplitEditorInGroupLayout",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.toggleStatusbarVisibility",
+      "source": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.action.unlockEditorGroup",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.action.unpinEditor",
+      "source": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.extensions.action.showExtensionsForLanguage",
+      "source": "src/vs/workbench/contrib/extensions/browser/extensionsActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.extensions.action.showExtensionsWithIds",
+      "source": "src/vs/workbench/contrib/extensions/browser/extensionsActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.extensions.uninstallExtension",
+      "source": "src/vs/workbench/contrib/extensions/browser/extensionsActions.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.acceptLocalChanges",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.collapseExplorerFolders",
+      "source": "src/vs/workbench/contrib/files/browser/views/explorerView.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.compareFileWith",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.compareNewUntitledTextFiles",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.compareWithClipboard",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.compareWithSaved",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.createFileFromExplorer",
+      "source": "src/vs/workbench/contrib/files/browser/views/explorerView.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.createFolderFromExplorer",
+      "source": "src/vs/workbench/contrib/files/browser/views/explorerView.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.focusFilesExplorer",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.refreshFilesExplorer",
+      "source": "src/vs/workbench/contrib/files/browser/views/explorerView.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.revertLocalChanges",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.files.action.saveAllInGroup",
+      "source": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "registeredInRsCode": true
+    },
+    {
+      "id": "workbench.files.action.showActiveFileInExplorer",
+      "source": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.scm.action.graph.addHistoryItemChangeToChat",
+      "source": "src/vs/workbench/contrib/scm/browser/scmHistoryChatContext.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.scm.action.graph.addHistoryItemToChat",
+      "source": "src/vs/workbench/contrib/scm/browser/scmHistoryChatContext.ts",
+      "registeredInRsCode": false
+    },
+    {
+      "id": "workbench.scm.action.graph.summarizeHistoryItem",
+      "source": "src/vs/workbench/contrib/scm/browser/scmHistoryChatContext.ts",
+      "registeredInRsCode": false
+    }
+  ],
+  "commit": "661626d0e72f97806550790a98fb87116c9db825",
+  "nativeOutsideEntrypoints": [
+    "editor.action.clipboardPasteAction",
+    "editor.action.toggleColumnSelection",
+    "workbench.action.gotoLine",
+    "workbench.action.openSettingsJson",
+    "workbench.action.openWorkspaceSettingsFile",
+    "workbench.view.explorer"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "dpi": 1,
+  "viewport": [
+    1100,
+    740
+  ],
+  "parts": {
+    "workbench.parts.titlebar": [
+      0,
+      0,
+      1100,
+      35,
+      "rgb(25, 26, 27)"
+    ],
+    "workbench.parts.activitybar": [
+      4,
+      35,
+      44,
+      673,
+      "rgb(25, 26, 27)"
+    ],
+    "action-item icon checked": [
+      8,
+      39,
+      36,
+      36,
+      "rgba(0, 0, 0, 0)"
+    ],
+    "action-item icon": [
+      8,
+      668,
+      36,
+      36,
+      "rgba(0, 0, 0, 0)"
+    ],
+    "workbench.parts.sidebar": [
+      48,
+      35,
+      275,
+      673,
+      "rgb(25, 26, 27)"
+    ],
+    "workbench.parts.editor": [
+      327,
+      35,
+      769,
+      673,
+      "rgb(18, 19, 20)"
+    ],
+    "editor-group-container inactive": [
+      328,
+      36,
+      383,
+      671,
+      "rgba(0, 0, 0, 0)"
+    ],
+    "title tab-actions-reserve-space tabs show-file-icons connected-tabs-labels": [
+      711,
+      36,
+      384,
+      54,
+      "rgb(18, 19, 20)"
+    ],
+    "breadcrumbs-control with-editor-type backslash-path relative-path": [
+      711,
+      68,
+      384,
+      22,
+      "rgba(0, 0, 0, 0)"
+    ],
+    "margin": [
+      711,
+      90,
+      68,
+      674,
+      "rgb(18, 19, 20)"
+    ],
+    "editor-group-container active": [
+      711,
+      36,
+      384,
+      671,
+      "rgba(0, 0, 0, 0)"
+    ],
+    "workbench.parts.statusbar": [
+      0,
+      712,
+      1100,
+      28,
+      "rgb(25, 26, 27)"
+    ]
+  }
+}

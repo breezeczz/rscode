@@ -1,0 +1,1275 @@
+{
+  "repository": "https://github.com/microsoft/vscode",
+  "tag": "1.148.0",
+  "commit": "661626d0e72f97806550790a98fb87116c9db825",
+  "files": [
+    {
+      "path": "src/vs/base/common/search.ts",
+      "rust": "src/editor/search.rs",
+      "sha256": "a5880ef5a2200fbf57390ed4fa422f12a4e58b61ce103687bf975ba714e03436"
+    },
+    {
+      "path": "src/vs/base/browser/ui/grid/gridview.ts",
+      "rust": "src/workbench/grid.rs",
+      "sha256": "78ef4a99effc8f7da3eba82930d5d2d8a4cebf6d15e96c168967bfa10c025f52"
+    },
+    {
+      "path": "src/vs/base/browser/ui/splitview/splitview.ts",
+      "rust": "src/workbench/grid.rs",
+      "sha256": "497693a3594bf4eefc85a78920b490c6a34036a3936399d9d7a158d4585f8db3"
+    },
+    {
+      "path": "src/vs/editor/common/core/position.ts",
+      "rust": "src/editor/core.rs",
+      "sha256": "b69aae3ba93326bba1bab591cba8d59cb5314f95d81ee222237c0a802bc1d6c9"
+    },
+    {
+      "path": "src/vs/editor/common/core/range.ts",
+      "rust": "src/editor/core.rs",
+      "sha256": "6fd33470d628380712d7162369f89d5aedeac831639f6d909bcd6892b272bb95"
+    },
+    {
+      "path": "src/vs/editor/common/core/selection.ts",
+      "rust": "src/editor/core.rs",
+      "sha256": "b42866bc51ebb7889275eacb12a993603d020ff80569b957d6e07c5002acbf03"
+    },
+    {
+      "path": "src/vs/editor/common/core/textChange.ts",
+      "rust": "src/editor/text_change.rs",
+      "sha256": "8dd65438aec840a9f58458b7cd7f71a11f14c70488df45d5480a9a43800cb64c"
+    },
+    {
+      "path": "src/vs/editor/common/model/pieceTreeTextBuffer/rbTreeBase.ts",
+      "rust": "src/editor/rb_tree.rs",
+      "sha256": "e96beaed12f472afda399d7662052eddf2e25951c168d6673fabde3c6fa262aa"
+    },
+    {
+      "path": "src/vs/editor/common/model/pieceTreeTextBuffer/pieceTreeBase.ts",
+      "rust": "src/editor/piece_tree.rs",
+      "sha256": "0bd0b699eb456f90c6c45cf61bebdc6e69181806036c537189d7ef83a874b46d"
+    },
+    {
+      "path": "src/vs/editor/common/model/pieceTreeTextBuffer/pieceTreeTextBufferBuilder.ts",
+      "rust": "src/editor/piece_tree.rs",
+      "sha256": "311c7c5f89cfd7a24d801370321a2bd30afedd185fba9f49e1bebbffd1c904cf"
+    },
+    {
+      "path": "src/vs/editor/common/model/pieceTreeTextBuffer/pieceTreeTextBuffer.ts",
+      "rust": "src/editor/model.rs",
+      "sha256": "cd2a3d450443dd9fbcd073213095dd8a0895976ab7097076c4474e8da7f21c8d"
+    },
+    {
+      "path": "src/vs/editor/common/model/textModel.ts",
+      "rust": "src/editor/model.rs",
+      "sha256": "841861c71e02f3bbf301fdde6618c703d82ac09ca7b6b9f1b826ab93542891e3"
+    },
+    {
+      "path": "src/vs/editor/common/model/editStack.ts",
+      "rust": "src/editor/model.rs",
+      "sha256": "406a22174f0b5a58407e1e8adc5816ada835072f6e0ca211896d6c71bceb7077"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursorTypeEditOperations.ts",
+      "rust": "src/editor/model.rs",
+      "sha256": "b6911a6b0d560efe6a90fe24bd487b296d08259db003164eca0b9793d5dca30c"
+    },
+    {
+      "path": "src/vs/editor/common/model/textModelSearch.ts",
+      "rust": "src/editor/search.rs",
+      "sha256": "5876a3f7e735ab74ee6ab338521f180e560b1839e0f32cdf29823cbb8c68a778"
+    },
+    {
+      "path": "src/vs/editor/contrib/find/browser/findModel.ts",
+      "rust": "src/workbench/mod.rs",
+      "sha256": "fe74e222208823070a582aff74c54845a8c6edd9e6262d5655e19c7ee6d7ccb7"
+    },
+    {
+      "path": "src/vs/editor/contrib/find/browser/replacePattern.ts",
+      "rust": "src/editor/search.rs",
+      "sha256": "84564b51c8a54ac41876ec74a8326ae132eaf8be6feb2765df864c67b5b446b9"
+    },
+    {
+      "path": "src/vs/editor/contrib/format/browser/format.ts",
+      "rust": "src/editor/format.rs",
+      "sha256": "6e746c950731150163a26e473db322656434933739788ea0ddffdd3f613369ec"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/minimap/minimapPreBaked.ts",
+      "rust": "assets/minimap.bin",
+      "sha256": "cd0b7dcbb7277ba3ede8467c3b8814dcc8b31888a4a5c2f204c8bdfb54b04858"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/minimap/minimapCharRenderer.ts",
+      "rust": "src/workbench/minimap.rs",
+      "sha256": "c47711a3201ea2da99cc67355c8c1ed0350a5f9be3e6096a963ceefc873a0db4"
+    },
+    {
+      "path": "src/vs/editor/common/config/editorOptions.ts",
+      "rust": "src/workbench/minimap.rs",
+      "sha256": "1bc1b0f090f0ca21b26d99a10e08f143ccb83112ae568cba945e949abbbf5de9"
+    },
+    {
+      "path": "src/vs/workbench/common/editor/editorGroupModel.ts",
+      "rust": "src/editor/group.rs",
+      "sha256": "c72776f936e0d9fd829905c5639b0de534937deb4246fb6ac46ecafced555165"
+    },
+    {
+      "path": "src/vs/workbench/services/search/node/ripgrepTextSearchEngine.ts",
+      "rust": "src/ripgrep.rs",
+      "sha256": "fb7f0bfdfadd82609bd2a42b127839335b4da4c41999b994ff79932328f7bd50"
+    },
+    {
+      "path": "src/vs/workbench/browser/layout.ts",
+      "rust": "src/workbench/paint.rs",
+      "sha256": "01bfe4fd0d6536a7cf4059ed058aebcce03bbf4b7426672102d8073891b9a676"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/editor/editorTabsControl.ts",
+      "rust": "src/workbench/paint.rs",
+      "sha256": "ab540c50c434053ac67126ac5ea9094c9ce23af8d14f8b336bea30721a44af6a"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/statusbar/statusbarPart.ts",
+      "rust": "src/workbench/paint.rs",
+      "sha256": "4982bb142f08bbafe8499e14605dff664346cc80c775f42bf91b0568362c0f69"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/activitybar/activitybarPart.ts",
+      "rust": "src/workbench/paint.rs",
+      "sha256": "35ba8e730a362e859d12a713e7db49006526c32a231daec1421676c20b530292"
+    },
+    {
+      "path": "src/vs/workbench/services/layout/browser/layoutService.ts",
+      "rust": "src/workbench/paint.rs",
+      "sha256": "78e12010e78c89abc6b1f959cc6a89f3300bc5aaa83b5f70dd9420f5ba1e08c8"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/browser/folding.ts",
+      "rust": "src/workbench/folding.rs",
+      "sha256": "42cd6850f3272b25a1c71ffe73465eb121523cd5a8255a7abd1ef868dc463115"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/browser/foldingDecorations.ts",
+      "rust": "src/editor/folding/model.rs",
+      "sha256": "d1451e6134ad865d033617323c2c77d8a05f1a28d8ceffb8661c128ce1011c2f"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/browser/foldingRanges.ts",
+      "rust": "src/editor/folding/regions.rs",
+      "sha256": "6ad85304ae765f03504acf5c0cea63a5c1dfefe080d68c4c0e8aebb6e56cf352"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/browser/foldingModel.ts",
+      "rust": "src/editor/folding/model.rs",
+      "sha256": "30759ad0a8bd0153be03e5ccdb79649505be46e7588b3925468c10b53c0dd064"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/browser/hiddenRangeModel.ts",
+      "rust": "src/editor/folding/model.rs",
+      "sha256": "8b49669e963e7c1354235b3582b9fc696997110a9bdc0028410298f7f81fefa6"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/browser/indentRangeProvider.ts",
+      "rust": "src/editor/folding/indent.rs",
+      "sha256": "14b920d8d099c5973d3903880b90a1d6663b26d7cd8a712af5d01be185c25a7a"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/browser/syntaxRangeProvider.ts",
+      "rust": "src/editor/folding/syntax.rs",
+      "sha256": "c6a5c8cf6dae2c12cbedaa4ad8239205df63b6704f67374231b82a6bc24b80e6"
+    },
+    {
+      "path": "src/vs/editor/common/viewModel/monospaceLineBreaksComputer.ts",
+      "rust": "src/editor/wrapping.rs",
+      "sha256": "e722e6cbb7e0997e0f8a9bae7c2e5c182bfd2951977a89f04824a58b13f30c2e"
+    },
+    {
+      "path": "src/vs/editor/common/modelLineProjectionData.ts",
+      "rust": "src/editor/wrapping.rs",
+      "sha256": "47d13fdf221e61481ef3ba4643723d768d2b134165bef92565735136989b3faa"
+    },
+    {
+      "path": "src/vs/editor/common/viewModel/viewModelLines.ts",
+      "rust": "src/editor/view_lines.rs",
+      "sha256": "3c0f8b593b3909b725c41d189066c8f4ac9ba7d34b910787153463ef1b499ad5"
+    },
+    {
+      "path": "src/vs/editor/common/model/intervalTree.ts",
+      "rust": "src/editor/interval_tree.rs",
+      "sha256": "4cb81bae1281ada05fd31391e816b36e0af79e0960f4c34c61fdb9df65f87bf7"
+    },
+    {
+      "path": "src/vs/editor/common/textModelEvents.ts",
+      "rust": "src/editor/decoration_store.rs",
+      "sha256": "06958d775aea5dbb06fef0b6d64bb77cb1bb7666c5cc1ce4dfcf850845bfb2b2"
+    },
+    {
+      "path": "src/vs/editor/contrib/find/browser/findDecorations.ts",
+      "rust": "src/workbench/find_decorations.rs",
+      "sha256": "3a013234904c145654031379c6f6508af404e36fe1753ead763ac5af81858be1"
+    },
+    {
+      "path": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "rust": "src/editor/commands/mod.rs",
+      "sha256": "19d641073851f08667c316c4a0571e3739ecdd1c5465d8c44eacf395a3c2a91c"
+    },
+    {
+      "path": "src/vs/editor/contrib/linesOperations/browser/copyLinesCommand.ts",
+      "rust": "src/editor/commands/lines.rs",
+      "sha256": "8e77ac52db54fc056b07bc7ef4c16888a382fd21c1cdd4771101834b8e3ab892"
+    },
+    {
+      "path": "src/vs/editor/contrib/linesOperations/browser/moveLinesCommand.ts",
+      "rust": "src/editor/commands/lines.rs",
+      "sha256": "686423cf96eb4fa887859aa16fcb8ca9d29df80503c6ee0d65960fecc4570ae7"
+    },
+    {
+      "path": "src/vs/editor/contrib/linesOperations/browser/sortLinesCommand.ts",
+      "rust": "src/editor/commands/mod.rs",
+      "sha256": "379989ea9963af6b63bb50fe9dfb3456370f68d26d6faf54ff79e7424afdf8a5"
+    },
+    {
+      "path": "src/vs/base/browser/ui/grid/grid.ts",
+      "rust": "src/editor/layout.rs",
+      "sha256": "e7b5e86d2c39a467f2d1631622669298f7e31289804e186d9e7c7fd91acafb5e"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/editor/editorPart.ts",
+      "rust": "src/workbench/session_state.rs",
+      "sha256": "8393523cac14cffd038b9fa93a8779be2b0a18d9471a6d392d8ebf50e556844e"
+    },
+    {
+      "path": "src/vs/workbench/contrib/files/browser/editors/fileEditorHandler.ts",
+      "rust": "src/session.rs",
+      "sha256": "0e6ff029b208ed95a50fd882ba0380ce1f17a0e2f246bccc80e5240a122e569a"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursorWordOperations.ts",
+      "rust": "src/editor/commands/word.rs",
+      "sha256": "119d21b91afec5d35af1d1ec83951959170222cb0bb625c8e6e3c877ed97f5b6"
+    },
+    {
+      "path": "src/vs/editor/common/core/wordCharacterClassifier.ts",
+      "rust": "src/editor/commands/word.rs",
+      "sha256": "ef7830423d9bd56face300301120fb27259fa41916a61e7b6aeb5d66951c8c87"
+    },
+    {
+      "path": "src/vs/editor/contrib/wordOperations/browser/wordOperations.ts",
+      "rust": "src/editor/commands/word/registry.rs",
+      "sha256": "6b5770a41581b0fa14124b712db6f7ac091974bea9a7bfbd6911c28046898f70"
+    },
+    {
+      "path": "src/vs/editor/contrib/wordPartOperations/browser/wordPartOperations.ts",
+      "rust": "src/editor/commands/word/registry.rs",
+      "sha256": "383815ab700d1b4ffe2e47eb036de1e1bda5a155d318838b048b83664ac6c2ea"
+    },
+    {
+      "path": "src/vs/editor/common/viewModel/modelLineProjection.ts",
+      "rust": "src/editor/view_lines.rs",
+      "sha256": "f9a2f9c3e5a22f809c374c03abad8b49dca29677ab1254c5f4d2948a85575ec4"
+    },
+    {
+      "path": "src/vs/editor/editor.all.ts",
+      "rust": "tools/command-inventory.cjs",
+      "sha256": "ed386b3b55c1e79373f7d63ec32d15a254ca0f888d902a75ae6852a28714b7e3"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/editor/editor.contribution.ts",
+      "rust": "tools/command-inventory.cjs",
+      "sha256": "74194cd44a901a688ebf5ba4b87b570342b489b12262a293517a75471ce05fc3"
+    },
+    {
+      "path": "src/vs/workbench/contrib/files/browser/fileActions.contribution.ts",
+      "rust": "tools/command-inventory.cjs",
+      "sha256": "fac4eef81e9d25157fd828368811fd433b56a311bb14ec281424ea383928af65"
+    },
+    {
+      "path": "src/vs/workbench/contrib/files/browser/files.contribution.ts",
+      "rust": "tools/command-inventory.cjs",
+      "sha256": "01bd5819348928902a67508744f16db474b3171b79b064a5ec1c6d3ca2ef80bb"
+    },
+    {
+      "path": "src/vs/workbench/contrib/search/browser/search.contribution.ts",
+      "rust": "tools/command-inventory.cjs",
+      "sha256": "5eb7b5a70bc8469d6bbbb74887c4d109050ec73353dc444a252aa0bfab32058b"
+    },
+    {
+      "path": "src/vs/workbench/contrib/output/browser/output.contribution.ts",
+      "rust": "tools/command-inventory.cjs",
+      "sha256": "bff4ad2416eb00f5824d1d193d00fc06ea00ad2a1593a6f9d8bb03aaa2e9c49b"
+    },
+    {
+      "path": "src/vs/workbench/browser/actions/layoutActions.ts",
+      "rust": "tools/command-inventory.cjs",
+      "sha256": "ca114b8f78b9a5e5f0e0cd33af5d0afe93b19cb4298eec452c1233074462d92a"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursorMoveOperations.ts",
+      "rust": "src/editor/navigation.rs",
+      "sha256": "5f9d930d83395050bbdddb84e8f2519a06f43700bbbb29a93cbb72bd552532f6"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursorMoveCommands.ts",
+      "rust": "src/editor/navigation.rs",
+      "sha256": "8847f06971fec13807a51e0eef35434d1b17c687301010ce26260080831f96fd"
+    },
+    {
+      "path": "src/vs/editor/browser/coreCommands.ts",
+      "rust": "src/workbench/navigation.rs",
+      "sha256": "68f22613a117e8782e18800c04d9623d207e3272626cdd34936efeba90d62c78"
+    },
+    {
+      "path": "src/vs/editor/common/core/cursorColumns.ts",
+      "rust": "src/editor/navigation.rs",
+      "sha256": "ad77ad13290b47a1102d567a762d6fe8cd7bb7ae4e1f3b5ae0f2338939679702"
+    },
+    {
+      "path": "src/vs/editor/contrib/multicursor/browser/multicursor.ts",
+      "rust": "src/editor/commands/multicursor.rs",
+      "sha256": "2fb374ce11c1e585468154aa5416e5ca435db0cf82c4194bb8cd42384e1ab3eb"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursorCollection.ts",
+      "rust": "src/editor/commands/multicursor.rs",
+      "sha256": "64237df92f27eb889a5b62da32f6f84fe08fd1c8a7714c93b746a7f26ee99353"
+    },
+    {
+      "path": "src/vs/editor/contrib/comment/browser/lineCommentCommand.ts",
+      "rust": "src/editor/commands/comment.rs",
+      "sha256": "5989eea23203de411d50c5146bd70e0878f4362054d609d28bb14d2694e1194c"
+    },
+    {
+      "path": "src/vs/editor/contrib/comment/browser/blockCommentCommand.ts",
+      "rust": "src/editor/commands/comment.rs",
+      "sha256": "a04466c096f5d51c1f1bd486beb6e559d611d2a81a56f96bd85cbb3567f2794b"
+    },
+    {
+      "path": "src/vs/editor/contrib/comment/browser/comment.ts",
+      "rust": "src/workbench/input.rs",
+      "sha256": "e050338cc62ce8d254caec1b14cce2172badfe56dd7d611ae2241bb0c1e6a59e"
+    },
+    {
+      "path": "src/vs/editor/contrib/anchorSelect/browser/anchorSelect.ts",
+      "rust": "src/editor/commands/anchor.rs",
+      "sha256": "a7fb3c0ab1b813d73d9ef0a7dd2306f770bed71fefe4d8059f8c1546dde62b13"
+    },
+    {
+      "path": "src/vs/editor/contrib/wordOperations/test/browser/wordOperations.test.ts",
+      "rust": "tests/word_commands.rs",
+      "sha256": "3943d1ceb8808b25fe5e7f7cd80328fc5a69c2cc73508f2edb57a26b1ad78d49"
+    },
+    {
+      "path": "src/vs/editor/contrib/wordPartOperations/test/browser/wordPartOperations.test.ts",
+      "rust": "tests/word_commands.rs",
+      "sha256": "0df0bea20145c33fadb5c48a18ffbcf3fc60eedc14842ebc573bc4cb84df4edc"
+    },
+    {
+      "path": "src/vs/editor/contrib/multicursor/test/browser/multicursor.test.ts",
+      "rust": "tests/multicursor.rs",
+      "sha256": "ea97032c051655cec1fab0c5bf722d2aeb2848da93c304c748bfb486c1f1730f"
+    },
+    {
+      "path": "src/vs/editor/test/browser/controller/cursorMoveCommand.test.ts",
+      "rust": "tests/navigation.rs",
+      "sha256": "677d71e68e359dee21c4332027ef1bbb29fac231d84b2a2c2041ea9849cca3f8"
+    },
+    {
+      "path": "src/vs/editor/test/browser/viewModel/modelLineProjection.test.ts",
+      "rust": "tests/view_projection.rs",
+      "sha256": "3e55d0622476023a9e395d2b0f52fa95f42a0588fef12738f2a77c69d533db89"
+    },
+    {
+      "path": "src/vs/editor/test/common/viewModel/monospaceLineBreaksComputer.test.ts",
+      "rust": "tests/wrapping.rs",
+      "sha256": "bf8305e989a3560e96f645d03e81e32d7ffafa90fa8b81c04c47f52bc422f5f9"
+    },
+    {
+      "path": "src/vs/editor/test/common/model/modelDecorations.test.ts",
+      "rust": "tests/decorations.rs",
+      "sha256": "62c65e459f9ac440e4c3033c68852d3a92847cfbc221041df3a8cda718432e7c"
+    },
+    {
+      "path": "src/vs/editor/test/common/model/intervalTree.test.ts",
+      "rust": "src/editor/interval_tree.rs",
+      "sha256": "7d86ebfd75b8d7adc763b61d9336c2fc307e83e6e777ebc75524d256ee7af7f8"
+    },
+    {
+      "path": "src/vs/workbench/test/browser/parts/editor/editorGroupModel.test.ts",
+      "rust": "tests/group_state.rs",
+      "sha256": "bf173026093dd534339d0fb17a35a8344cd5edffd238af1a716a89a954e15df1"
+    },
+    {
+      "path": "src/vs/base/test/browser/ui/grid/grid.test.ts",
+      "rust": "tests/serialized_grid.rs",
+      "sha256": "408b4e2712c7dcbe749e2908cf741c67ecf1c090864959dcb73839ca4cec3e4b"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/test/browser/foldingModel.test.ts",
+      "rust": "tests/folding.rs",
+      "sha256": "3314dce84acf8680ca8f4b939636814e526e349468942c7723b69cc33a926acd"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/test/browser/foldingRanges.test.ts",
+      "rust": "tests/folding.rs",
+      "sha256": "ddc08cf658db6102d4f6fd1c79db0e8121eb307a4af160f76775cca17c935622"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/test/browser/hiddenRangeModel.test.ts",
+      "rust": "tests/folding.rs",
+      "sha256": "2cd08285265529d25a43a537adab4751700fd4d059595e829b19faa48ece4c2a"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/test/browser/indentFold.test.ts",
+      "rust": "tests/folding.rs",
+      "sha256": "de3c58bc347a591dc3541c10c426a2309e03507c53d3565c518367f168023118"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/test/browser/indentRangeProvider.test.ts",
+      "rust": "tests/folding.rs",
+      "sha256": "7dcffbd5f0c1e90cbd2d0e68999a04bf96f8ad23cdd3408578a6331ee239f217"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/test/browser/syntaxFold.test.ts",
+      "rust": "tests/folding.rs",
+      "sha256": "c7805556d11477ebb8201aac88f01f362f5cb9d4bfb2210ade8c78b88cb976dd"
+    },
+    {
+      "path": "src/vs/editor/contrib/comment/test/browser/blockCommentCommand.test.ts",
+      "rust": "tests/comments.rs",
+      "sha256": "2d8eb669572786bc42b48ce87ca9d3d470c3b2f8f06852680a1cb9975102d41b"
+    },
+    {
+      "path": "src/vs/editor/contrib/comment/test/browser/lineCommentCommand.test.ts",
+      "rust": "tests/comments.rs",
+      "sha256": "34203e17fa794babe32128ea21ca5ff472839b0e333f34c0cd00e2fdd3e7a29a"
+    },
+    {
+      "path": "src/vs/editor/contrib/linesOperations/test/browser/copyLinesCommand.test.ts",
+      "rust": "tests/line_commands.rs",
+      "sha256": "7123e3d2506f16348a9646d8db07b5f64c40c964d46811cb733f56031acec431"
+    },
+    {
+      "path": "src/vs/editor/contrib/linesOperations/test/browser/linesOperations.test.ts",
+      "rust": "tests/line_commands.rs",
+      "sha256": "952c06d911b08caba30f7b595dd24dde99610a44261400398d57ccf890276e1e"
+    },
+    {
+      "path": "src/vs/editor/contrib/linesOperations/test/browser/moveLinesCommand.test.ts",
+      "rust": "tests/line_commands.rs",
+      "sha256": "4f49c5cc653348c45b1f6e00eda4ccf77f4fcbb50ee51ef021fb9ae6c44ae238"
+    },
+    {
+      "path": "src/vs/editor/contrib/linesOperations/test/browser/sortLinesCommand.test.ts",
+      "rust": "tests/line_commands.rs",
+      "sha256": "e5947ae568527a3833d6476235738c04df6eb6385a939d7911405ea0650513fe"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursorColumnSelection.ts",
+      "rust": "src/editor/column_selection.rs",
+      "sha256": "4c80acdbd72c53bc8495bede97cfd3f4a79af175ee88c6feb1316980f078b0ba"
+    },
+    {
+      "path": "src/vs/editor/browser/view/viewController.ts",
+      "rust": "src/workbench/columns.rs",
+      "sha256": "141c86256a0929f0fd1a8b466a6ee56d477fab4a5bca5063a8c55ee8d0d6a2fe"
+    },
+    {
+      "path": "src/vs/editor/common/commands/columnSelectionPasteCommand.ts",
+      "rust": "src/editor/clipboard.rs",
+      "sha256": "99fa1de692edac8052fb99ec5ca0eed84ecdd6a186876d6a88ec52c0f08425ec"
+    },
+    {
+      "path": "src/vs/editor/browser/controller/editContext/clipboardUtils.ts",
+      "rust": "src/editor/clipboard.rs",
+      "sha256": "6271258245ed85050da75d95ac0417371d312ff22cd1e80c06e397f2941c375d"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursorDeleteOperations.ts",
+      "rust": "src/editor/clipboard.rs",
+      "sha256": "a969af06b4adf17202497e2b6c5414fa646d49a6d37b533e523b1475e55255be"
+    },
+    {
+      "path": "src/vs/editor/common/viewModel/viewModelImpl.ts",
+      "rust": "src/editor/clipboard.rs",
+      "sha256": "3689f786022e48730d6b449514d3d816ff1f34acbc85af2205f5885029f34e23"
+    },
+    {
+      "path": "src/vs/editor/test/browser/controller/columnSelectionPaste.test.ts",
+      "rust": "tests/column_selection.rs",
+      "sha256": "4b584bd051a87d4de67eb93e1e379e0b437f9f4743312880eec8d972de402526"
+    },
+    {
+      "path": "src/vs/editor/test/browser/controller/clipboardUtils.test.ts",
+      "rust": "tests/column_selection.rs",
+      "sha256": "411693e95841759f96f8799549ebabea8e4a02111e601ed2580039b7dac21a39"
+    },
+    {
+      "path": "src/vs/editor/test/browser/controller/cursor.test.ts",
+      "rust": "tests/column_selection.rs",
+      "sha256": "c20231efe1aa92ca9c2fc4e70ca5862e9faf85656222784c840ed6e34dd2049b"
+    },
+    {
+      "path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsImpl.ts",
+      "rust": "src/editor/brackets.rs",
+      "sha256": "7590390b4e9c2c32dc50a904dc1431198ec4605e963c4aa50737779b7b771c60"
+    },
+    {
+      "path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/bracketPairsTree.ts",
+      "rust": "src/editor/brackets.rs",
+      "sha256": "a45973f3d5bc123be9acedc02819fc638c289fbfd5c8bf74d145ee660a083c07"
+    },
+    {
+      "path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/parser.ts",
+      "rust": "src/editor/brackets.rs",
+      "sha256": "183ff30e8ba1e211687cf7e07b52dcd74f0232b70c6c014f757ec1794da6f462"
+    },
+    {
+      "path": "src/vs/editor/common/model/bracketPairsTextModelPart/bracketPairsTree/tokenizer.ts",
+      "rust": "src/workbench/syntax.rs",
+      "sha256": "b537592cdba9b4f2817da9786c16e825b7d658e516212f9ffc9b894a4ea4763d"
+    },
+    {
+      "path": "src/vs/editor/contrib/bracketMatching/browser/bracketMatching.ts",
+      "rust": "src/editor/brackets.rs",
+      "sha256": "7056cc40f4f150a925885470e44e07a22119a6d0fda51a6150ac290df12c6902"
+    },
+    {
+      "path": "src/vs/editor/contrib/bracketMatching/test/browser/bracketMatching.test.ts",
+      "rust": "tests/brackets.rs",
+      "sha256": "68d76638cf0719952e4d15df28e591fb69c94de8827c425a308d01e08e3221ed"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/overviewRuler/decorationsOverviewRuler.ts",
+      "rust": "src/editor/overview.rs",
+      "sha256": "05be00a3ce96f6aea231e1152a821913fe9ccdec81e306682dec328f605dcf5c"
+    },
+    {
+      "path": "src/vs/editor/common/viewModel.ts",
+      "rust": "src/editor/overview.rs",
+      "sha256": "12a24fa3e36352168060a48551e76bcaeef60942ac0161d7fec12dda60d3e1ee"
+    },
+    {
+      "path": "src/vs/editor/common/viewModel/overviewZoneManager.ts",
+      "rust": "tools/overview-oracle.cjs",
+      "sha256": "3ea7e01e1629e454443a11a96a379281743c2e3bd0e542a26ccf693aade6c746"
+    },
+    {
+      "path": "src/vs/editor/test/common/view/overviewZoneManager.test.ts",
+      "rust": "tests/overview.rs",
+      "sha256": "1f05265926e6579ecaff1ca28f30b7f459f52469d3b003beabffab0a0c64315b"
+    },
+    {
+      "path": "src/vs/editor/contrib/bracketMatching/browser/bracketMatching.css",
+      "rust": "src/workbench/renderer.rs",
+      "sha256": "469e4f9ea1cf1ae27d4aa9a9bdd6270038a01cf799a3798ea0d9540d094853dc"
+    },
+    {
+      "path": "src/vs/editor/common/languages/languageConfigurationRegistry.ts",
+      "rust": "src/workbench/syntax.rs",
+      "sha256": "cef5668bcfb146b9693833a8710c8489ee5d469ab5fc171dd9a047645fc02927"
+    },
+    {
+      "path": "src/vs/editor/browser/controller/editContext/native/nativeEditContext.ts",
+      "rust": "src/workbench/clipboard.rs",
+      "sha256": "13bdb2e39717f7412a00ee8a80d94fda5999522f25e754f0aa6233d98f4f4a7e"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/editor/editorGroupView.ts",
+      "rust": "src/workbench/tabs.rs",
+      "sha256": "571978cb5f828e0c2d4114f93412131182d283d8ac861819b945808d3ae11207"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/editor/multiEditorTabsControl.ts",
+      "rust": "src/workbench/tab_drag.rs",
+      "sha256": "ecaf8eeff1fa926c35b813df883f42e6fc72737ea1e65d5ccc20cf51c1bd6638"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/editor/editorCommands.ts",
+      "rust": "src/workbench/tabs.rs",
+      "sha256": "361154ca0f8bf4f3bff4ba514ec3cde33485d2ecc6c95e9b79d1a160c28cbd54"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/editor/editorActions.ts",
+      "rust": "src/workbench/tabs.rs",
+      "sha256": "33b8c976dc1186c891815b69f578ab2d70e688d37b0508f905e6fda8dce6f914"
+    },
+    {
+      "path": "src/vs/workbench/services/editor/common/editorGroupFinder.ts",
+      "rust": "src/workbench/tabs.rs",
+      "sha256": "496293b71f0050b0c72349a0acdec70d7a60f9b63e0462bc7c406d9a9b0d03d1"
+    },
+    {
+      "path": "src/vs/editor/common/viewModel/glyphLanesModel.ts",
+      "rust": "src/editor/margin.rs",
+      "sha256": "6e6cae93cf6d3376fb3d7d4e6d3b7d9b38f7f0da2bced325dbaef2fb4b3383ef"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/glyphMargin/glyphMargin.ts",
+      "rust": "src/editor/margin.rs",
+      "sha256": "a437e5c77e308c5e8684f0d4db5715ce058485de26cc024ad15d5e66298652bc"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/linesDecorations/linesDecorations.ts",
+      "rust": "src/workbench/margins.rs",
+      "sha256": "e5ada206f3ff572f396ee9396ffee756b56e432bbb333aabf2ba9354cc9ed13f"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/marginDecorations/marginDecorations.ts",
+      "rust": "src/workbench/margins.rs",
+      "sha256": "3cd450bc3f17b6dd630c8592cde24f8c8ba8e9870e648545b95b762e8f74fc1e"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/lineNumbers/lineNumbers.ts",
+      "rust": "src/workbench/paint.rs",
+      "sha256": "763cfc4dec89518c644336b0b552c4f825db644a67697078a729b090225a352a"
+    },
+    {
+      "path": "src/vs/editor/browser/view.ts",
+      "rust": "src/workbench/margins.rs",
+      "sha256": "dc6513578567a25c0bc1f94a3dc4cce6669d219c2fb21e0f32c2c3b76b653ac5"
+    },
+    {
+      "path": "src/vs/editor/browser/controller/mouseTarget.ts",
+      "rust": "src/editor/margin_selection.rs",
+      "sha256": "ed7dcf900d3a2ec158faa9b9418a363c0272b9d4c350c05a9e79b052e878cddf"
+    },
+    {
+      "path": "src/vs/editor/browser/config/fontMeasurements.ts",
+      "rust": "src/workbench/renderer.rs",
+      "sha256": "942dea70add59aa4587ea03c0eda86a2fa833ce9506f7afb6324b3fb354ce8ad"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/wordWrapIndicator/wordWrapIndicator.ts",
+      "rust": "src/editor/view_settings.rs",
+      "sha256": "191a3f4e7eec7d68dc93d16f6133bfce67e724a39fdfc878430007dd43e75c55"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/wordWrapIndicator/wordWrapIndicator.css",
+      "rust": "src/workbench/paint.rs",
+      "sha256": "2d794c3dba4960dd04d81510645b2f4c02c512172d69476fdf7bf5906eb3227d"
+    },
+    {
+      "path": "src/vs/editor/contrib/folding/browser/folding.css",
+      "rust": "src/workbench/paint.rs",
+      "sha256": "abdfb784bd9f15e7c782abd9771afd590cbe18dafeb8dfd11658c548e6575f88"
+    },
+    {
+      "path": "src/vs/editor/common/viewModel/inlineDecorations.ts",
+      "rust": "src/editor/view_lines.rs",
+      "sha256": "8567e69c52958cb75cf819a38a407f5c5f79db726b8abef84a3d6200ef4a8d65"
+    },
+    {
+      "path": "src/vs/editor/test/common/viewModel/glyphLanesModel.test.ts",
+      "rust": "tests/margins.rs",
+      "sha256": "25fce51fda5087acc064dbf73ab912f2ddc068cda8ac07f29bfe71e79c13988b"
+    },
+    {
+      "path": "src/vs/editor/test/browser/config/editorLayoutProvider.test.ts",
+      "rust": "tests/margins.rs",
+      "sha256": "16aece2d68b7f30568409bfc3986de1415bbe937806e17bce35f489e4279b469"
+    },
+    {
+      "path": "src/vs/editor/test/browser/view/wordWrapIndicator.test.ts",
+      "rust": "tests/margins.rs",
+      "sha256": "66bfd497d93b80f2c0eacb00d2c91dcdadbd858294988be2b516ff062e31b828"
+    },
+    {
+      "path": "src/vs/platform/configuration/common/configurationModels.ts",
+      "rust": "src/editor/view_settings.rs",
+      "sha256": "fb0085ec157a6a3bcc05bb3913d53cc3a0b90ed689061b728a4c1e39c4c12355"
+    },
+    {
+      "path": "src/vs/workbench/services/preferences/common/preferencesModels.ts",
+      "rust": "src/editor/preferences.rs",
+      "sha256": "d90143da3e248c8e8b535ac04609b5b9cf0196459125ce08bc5b25718db5244c"
+    },
+    {
+      "path": "src/vs/workbench/services/preferences/browser/preferencesService.ts",
+      "rust": "src/workbench/preferences.rs",
+      "sha256": "637ff686a4d5ef5b4a6482762593bb25552c85379d11afcd7f60488246460d01"
+    },
+    {
+      "path": "src/vs/workbench/contrib/preferences/browser/preferencesWidgets.ts",
+      "rust": "src/workbench/preferences.rs",
+      "sha256": "acabd88b0d12d3cff93c931f8c6bc40af2c3a993e7bad6bd1c5c8a66e8f78526"
+    },
+    {
+      "path": "src/vs/workbench/contrib/preferences/browser/preferencesIcons.ts",
+      "rust": "src/workbench/renderer.rs",
+      "sha256": "c2700a71b720e9c70deb7919ab2292cead3924fba01f6339c6cb5191e7992191"
+    },
+    {
+      "path": "src/vs/workbench/contrib/preferences/browser/preferencesRenderers.ts",
+      "rust": "src/workbench/preferences.rs",
+      "sha256": "3a3a312a4d48893c26735bc2d4dba0c6bdccbf5866b24018a707626c1e5823d4"
+    },
+    {
+      "path": "src/vs/workbench/contrib/preferences/browser/preferences.contribution.ts",
+      "rust": "src/workbench/mod.rs",
+      "sha256": "29cde0b2cb8243e34aeb3af35bcac06d9737fb5eefa494ce451460ed051ed215"
+    },
+    {
+      "path": "src/vs/editor/common/viewLayout/lineHeights.ts",
+      "rust": "src/editor/line_heights.rs",
+      "sha256": "81f2df2247c70c1bbadbd5874ca3104338c98707c38e6a7cceeeb9540ae49540"
+    },
+    {
+      "path": "src/vs/editor/common/viewLayout/linesLayout.ts",
+      "rust": "src/editor/lines_layout.rs",
+      "sha256": "2265a18001e0158ec5b0dca17da6385e6101a46f47cbc2830f6a8028a7fdcd71"
+    },
+    {
+      "path": "src/vs/editor/common/viewLayout/viewLayout.ts",
+      "rust": "src/workbench/vertical.rs",
+      "sha256": "628be8f63ced174d6325773b20cb8bf263ebc073fc19632bd7657300d60c70a3"
+    },
+    {
+      "path": "src/vs/editor/common/config/fontInfo.ts",
+      "rust": "src/editor/font.rs",
+      "sha256": "2c25660d357242dbe90be0db4d7b1022ff4898baa722a689cb378cb8012ee74b"
+    },
+    {
+      "path": "src/vs/editor/common/config/editorZoom.ts",
+      "rust": "src/editor/view_settings.rs",
+      "sha256": "d0699e5bfe615838436f5e1fb2931a69518ce607bc00e4cb49861ef43f574658"
+    },
+    {
+      "path": "src/vs/editor/contrib/fontZoom/browser/fontZoom.ts",
+      "rust": "src/workbench/input.rs",
+      "sha256": "1c15fb0df3421566451b3e41c3cfda8f1a7260d972666e70e9d0bbe9b1b294a1"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/viewZones/viewZones.ts",
+      "rust": "src/editor/view_zones.rs",
+      "sha256": "9cb62bb235e89f9432515ff1739987a776f2bbcf4f7819087f01373a7f0e2c77"
+    },
+    {
+      "path": "src/vs/editor/common/model/tokens/tokenizationFontDecorationsProvider.ts",
+      "rust": "src/workbench/token_fonts.rs",
+      "sha256": "5103dcb3adca8fe3d979e48f33ab2d962d39fd9132959ff9d0146b99d41ca699"
+    },
+    {
+      "path": "src/vs/editor/common/languages/supports/tokenization.ts",
+      "rust": "src/workbench/token_fonts.rs",
+      "sha256": "5d2ecea6b9d44d9adee54c11b722e6f99288def2ccf0efbb7785f7b469f66964"
+    },
+    {
+      "path": "src/vs/workbench/services/themes/common/colorThemeData.ts",
+      "rust": "src/editor/theme_customizations.rs",
+      "sha256": "79567debc51ad9c9283dcfc9c5745fcdd51a1451deabc31acb548630d7c25b72"
+    },
+    {
+      "path": "src/vs/base/browser/ui/scrollbar/scrollbarState.ts",
+      "rust": "src/editor/scrollbar.rs",
+      "sha256": "f3cc8772ec057b3b55be2b69f1e502bbb43b9886c102d94fe107ca9fe6c29608"
+    },
+    {
+      "path": "src/vs/base/browser/ui/scrollbar/abstractScrollbar.ts",
+      "rust": "src/workbench/input.rs",
+      "sha256": "c00bc12b4d84525d09abe82c358cbec04a867e8952f0c24cc207d73925dcb8ac"
+    },
+    {
+      "path": "src/vs/base/test/browser/ui/scrollbar/scrollbarState.test.ts",
+      "rust": "tests/line_heights.rs",
+      "sha256": "d5b3386db8dd4e01fbe2b857b8fa40a06865f0eb8f8d03c95b99c087ecaeaa17"
+    },
+    {
+      "path": "src/vs/editor/test/common/viewLayout/linesLayout.test.ts",
+      "rust": "tests/line_heights.rs",
+      "sha256": "a49ccb881aad985965894ce8b6088d227baad1f03ed2cbb7e9c436b62eafedac"
+    },
+    {
+      "path": "src/vs/editor/test/common/viewLayout/lineHeights.test.ts",
+      "rust": "tests/line_heights.rs",
+      "sha256": "8ae19e2ee00bdc6cfd6b1c46cd09743ea03eba343341e0df306ea9f5bae13c84"
+    },
+    {
+      "path": "src/vs/base/common/hash.ts",
+      "rust": "src/backup.rs",
+      "sha256": "0c8da1f43d38436f169081a60e1d0aef0c69537f3ad8a9f27eb0fefc4feb4894"
+    },
+    {
+      "path": "src/vs/base/common/uri.ts",
+      "rust": "src/backup.rs",
+      "sha256": "768f9fb41fe93a8b41518ce19a1a872513ceebd07b889407c1a05ddd586b5beb"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/common/workingCopyBackup.ts",
+      "rust": "src/backup.rs",
+      "sha256": "9a3760e4a62423f3a59004023bed7614824245346e238e0e51ac57298aaaf7dc"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/common/workingCopyBackupService.ts",
+      "rust": "src/backup.rs",
+      "sha256": "d1fb9fbfbecf01601d779a97a2b2944eeeecfbca7d800ac6081a99a9ec5aa505"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/electron-browser/workingCopyBackupService.ts",
+      "rust": "src/backup.rs",
+      "sha256": "376d30bfc17e36a29e5fe5e9200bca1d735239dc8c687633cb17807d4b0f683e"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/common/workingCopy.ts",
+      "rust": "src/backup/tracker.rs",
+      "sha256": "ea113e76266ade329431fac267b4d3600e566abec243d5fab10c19f67dbc595a"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/common/workingCopyBackupTracker.ts",
+      "rust": "src/backup/tracker.rs",
+      "sha256": "ba1bc7efab58a623107a78080bce1c69a6a397a46a36be90278ad357362e2486"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/electron-browser/workingCopyBackupTracker.ts",
+      "rust": "src/backup/tracker.rs",
+      "sha256": "9d3564bc02321d6840c6d2ecfb9ebf732b3a489584f6668a54bf5d8f347148e4"
+    },
+    {
+      "path": "src/vs/platform/workspaces/node/workspaces.ts",
+      "rust": "src/session/window_slot.rs",
+      "sha256": "296896cbe17c2a40f3cde48d18b8e09e347784df4d96976a6d87f914dc125755"
+    },
+    {
+      "path": "src/vs/platform/backup/common/backup.ts",
+      "rust": "src/session/window_slot.rs",
+      "sha256": "f6f0d66475ab9291e58975d981b640509ca98c25f91ce97b3b0e7166d54bad29"
+    },
+    {
+      "path": "src/vs/workbench/services/untitled/common/untitledTextEditorHandler.ts",
+      "rust": "src/session.rs",
+      "sha256": "8d6ca5822ac87c90505df484b8110bb72e7e84edda0d0b3528a7b0441772ef78"
+    },
+    {
+      "path": "src/vs/workbench/services/untitled/common/untitledTextEditorModel.ts",
+      "rust": "src/platform.rs",
+      "sha256": "9eed23127ebb03c050ea337610003346175fc0fa19c7cf1d7d85e26419cbc424"
+    },
+    {
+      "path": "src/vs/workbench/services/untitled/common/untitledTextEditorService.ts",
+      "rust": "src/platform.rs",
+      "sha256": "eebd784fed479ce3cef2c05ee688a6a7c9b937b4da3a291d9a5b600464cf9e7b"
+    },
+    {
+      "path": "src/vs/workbench/services/textfile/common/textFileEditorModel.ts",
+      "rust": "src/platform.rs",
+      "sha256": "8785368ee9dde8c64857ba8297365bb4e265e9caf872b8beb7203ab2eec9269a"
+    },
+    {
+      "path": "src/vs/workbench/contrib/files/browser/fileCommands.ts",
+      "rust": "src/workbench/save.rs",
+      "sha256": "5ef7c6a6b6fd37bc913e7fe2b68baffcc02177349c4ecaa84949df9987d03c42"
+    },
+    {
+      "path": "src/vs/workbench/services/editor/browser/editorService.ts",
+      "rust": "src/workbench/save.rs",
+      "sha256": "f957bc594e2679cb8ff19192c4f2c5a4b2fa0c6b9b2a38fa315140c462992917"
+    },
+    {
+      "path": "src/vs/workbench/services/textfile/browser/textFileService.ts",
+      "rust": "src/workbench/save.rs",
+      "sha256": "886566605815367d3866be243994829729fd0b85c04ab7450b9de22ee93053eb"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/test/node/workingCopyBackupService.test.ts",
+      "rust": "tests/backups.rs",
+      "sha256": "fe9a6378b9beb1ff404f0324243b69ad5e288cb73b21681f7def6f6439beaf6e"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/test/electron-browser/workingCopyBackupService.test.ts",
+      "rust": "tests/backups.rs",
+      "sha256": "edb3bbf7caccf112ca37d4b3ee5d5b175279503449b866358bad2924d48c3ea1"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/test/browser/workingCopyBackupTracker.test.ts",
+      "rust": "tests/backups.rs",
+      "sha256": "60e5089b44ed56c0ee2d1baeea60be7366441b56d1fee0a22a0db370b1529e75"
+    },
+    {
+      "path": "src/vs/workbench/services/workingCopy/test/electron-browser/workingCopyBackupTracker.test.ts",
+      "rust": "tests/backups.rs",
+      "sha256": "78ab5aed273539ca8a3b65ff425bcca20a085d05714c6e33d4e70a779dfce1b9"
+    },
+    {
+      "path": "src/vs/editor/browser/widget/codeEditor/codeEditorWidget.ts",
+      "rust": "src/session.rs",
+      "sha256": "5db9ff1574e277801bb26cd7a1d07b817332a961801c199ff78697fb6c30fb02"
+    },
+    {
+      "path": "src/vs/editor/common/services/languageFeatureDebounce.ts",
+      "rust": "src/editor/folding/debounce.rs",
+      "sha256": "535d2b150fbe8c1b74c3474bfef97fae854ce2f3f2168370cba253d0c687df54"
+    },
+    {
+      "path": "src/vs/base/common/numbers.ts",
+      "rust": "src/editor/folding/debounce.rs",
+      "sha256": "2598d701b60fe02af4e6c9b44c2d71cd084ebcf3a2097b4ce7e30b56daef7fe7"
+    },
+    {
+      "path": "src/vs/base/common/map.ts",
+      "rust": "src/editor/folding/debounce.rs",
+      "sha256": "e66532ec19cf6accd524c9c64357942c4c5da7964bd295a7627b2bc867fb5c5a"
+    },
+    {
+      "path": "src/vs/editor/contrib/caretOperations/browser/caretOperations.ts",
+      "rust": "src/editor/commands/caret.rs",
+      "sha256": "790eeac57170fcc3f9f821ef28bf786c02f57feff2e0c94972213def156cc410"
+    },
+    {
+      "path": "src/vs/editor/contrib/caretOperations/browser/moveCaretCommand.ts",
+      "rust": "src/editor/commands/caret.rs",
+      "sha256": "9817d441562c19a295f710131045aa01e012cdc7d259b35eb96004584d340fa6"
+    },
+    {
+      "path": "src/vs/editor/contrib/caretOperations/browser/transpose.ts",
+      "rust": "src/editor/commands/caret.rs",
+      "sha256": "bf37e5804d3eb1f7e78790b2d552248cc978bb4dfe5cb303880e942a788f7646"
+    },
+    {
+      "path": "src/vs/editor/contrib/caretOperations/test/browser/moveCarretCommand.test.ts",
+      "rust": "tests/caret.rs",
+      "sha256": "eab09fcc7509870d47118a0237ed911f8c52e9ec616dc2b6278c6e4393df6418"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursor.ts",
+      "rust": "src/editor/commands/caret.rs",
+      "sha256": "5a786bf7c2309dd3c2dd71317c3c7bba0b6a9c17ceae94d986ef8f0f19a3bd29"
+    },
+    {
+      "path": "src/vs/editor/common/commands/replaceCommand.ts",
+      "rust": "src/editor/commands/caret.rs",
+      "sha256": "d5cb017cfdedcebc01095dbdfe9bbddb0f5a5aabce16297e2b09c20a884ce4aa"
+    },
+    {
+      "path": "src/vs/base/common/strings.ts",
+      "rust": "src/editor/navigation.rs",
+      "sha256": "f34e9c1e27bab35f29547e1e9cacfd5eb9c32dd5acfd40148dbf5397e3804a56"
+    },
+    {
+      "path": "src/vs/editor/contrib/smartSelect/browser/smartSelect.ts",
+      "rust": "src/editor/smart_select.rs",
+      "sha256": "5268c9998c6a77445dc0a6f919a1a9b5e2c2c4f56ef767227fc35ebb4a8bedd2"
+    },
+    {
+      "path": "src/vs/editor/contrib/smartSelect/browser/bracketSelections.ts",
+      "rust": "src/editor/smart_select.rs",
+      "sha256": "cd032619ee209cfce86b28929cbd63f4aa97a0f9d97b3010b4e9f87366701b85"
+    },
+    {
+      "path": "src/vs/editor/contrib/smartSelect/browser/wordSelections.ts",
+      "rust": "src/editor/smart_select.rs",
+      "sha256": "b9a9acefe45675933f0fd56dd3e28b9d904c589f6548ad8ee0dd1e986a2eb4a6"
+    },
+    {
+      "path": "src/vs/editor/contrib/smartSelect/test/browser/smartSelect.test.ts",
+      "rust": "tests/smart_select.rs",
+      "sha256": "9ee17b55e83f7f8e588ff1b81e0b5789a9994c641f77bf6137fd07b7c0389ba7"
+    },
+    {
+      "path": "src/vs/editor/common/core/wordHelper.ts",
+      "rust": "src/editor/word_helper.rs",
+      "sha256": "6f91676884dab09a935c7567a5ef9f8beec241aa0fe326e9af06f6336be102a4"
+    },
+    {
+      "path": "src/vs/editor/common/languages/supports/inplaceReplaceSupport.ts",
+      "rust": "src/editor/value_replace.rs",
+      "sha256": "6be87d4f5463416b6dd53ec3402bbba00f5c85cf5ae743fcb665619ec4de1b90"
+    },
+    {
+      "path": "src/vs/editor/contrib/inPlaceReplace/browser/inPlaceReplace.ts",
+      "rust": "src/workbench/value_replace.rs",
+      "sha256": "3ec316c5569214a1299467c62ac5bac67a10cf703b6d4539989be686fbbb42c1"
+    },
+    {
+      "path": "src/vs/editor/contrib/inPlaceReplace/browser/inPlaceReplaceCommand.ts",
+      "rust": "src/editor/value_replace.rs",
+      "sha256": "5267acf11ead02ff7ca3eb866cdab272e0a76cdc1fd85aab6ea118ec08dcce9b"
+    },
+    {
+      "path": "src/vs/editor/contrib/inPlaceReplace/browser/inPlaceReplace.css",
+      "rust": "src/workbench/value_replace.rs",
+      "sha256": "75cbe8381bfd1ec5c7290c87427a5fe0d91fa124569e863632dd1a686984d45d"
+    },
+    {
+      "path": "src/vs/editor/common/services/editorWebWorker.ts",
+      "rust": "src/editor/value_replace.rs",
+      "sha256": "62875bedcf5f43d7a86537cc9bd2f2ac3a54448daab4122fd7db11879b790ff9"
+    },
+    {
+      "path": "src/vs/editor/common/services/textModelSync/textModelSync.impl.ts",
+      "rust": "src/editor/word_helper.rs",
+      "sha256": "eb099ce38035898f9b61b1eb1c72a1494250e0220c0dbecabf7b43cf7c323e7b"
+    },
+    {
+      "path": "src/vs/editor/contrib/editorState/browser/editorState.ts",
+      "rust": "src/editor/value_replace.rs",
+      "sha256": "d2343ecfc28a1fa7f1987b2af797e1d28f483b344ede113e5ff1f294d564dc79"
+    },
+    {
+      "path": "src/vs/editor/contrib/editorState/test/browser/editorState.test.ts",
+      "rust": "tests/value_replace.rs",
+      "sha256": "b33b6e54e091fb3233f7512232833b3a8f027ac3f18ce69305fc6500ade707b2"
+    },
+    {
+      "path": "src/vs/editor/browser/view/domLineBreaksComputer.ts",
+      "rust": "src/editor/wrapping/advanced.rs",
+      "sha256": "2172a64c9dc974e339744160a67eeee5d524c1298c385a3dd77c5c6cb1783db6"
+    },
+    {
+      "path": "src/vs/editor/test/browser/view/domLineBreaksComputer.test.ts",
+      "rust": "tests/advanced_wrap.rs",
+      "sha256": "f5328942d0133da111dbf092e72837664dfa11b5add65f1f2f99d016dd598733"
+    },
+    {
+      "path": "src/vs/editor/browser/config/charWidthReader.ts",
+      "rust": "src/editor/wrapping/advanced.rs",
+      "sha256": "57848172b20da83933312953b7f7cbd8cc5de1c31fe7d355cbd60ddfe13baf14"
+    },
+    {
+      "path": "src/vs/editor/browser/config/domFontInfo.ts",
+      "rust": "src/editor/wrapping/advanced.rs",
+      "sha256": "30ae4a5a95fe7bf3384421c4e7d7fa80f28dc94b671a289868867b977bbd2fbc"
+    },
+    {
+      "path": "src/vs/editor/common/viewLayout/viewLineRenderer.ts",
+      "rust": "src/workbench/renderer/fonts/boxes.rs",
+      "sha256": "6ddd86b1e0f2181dabcd3d2d139e07d6f4b60a93092e048ce4dc17aa38dbc4fc"
+    },
+    {
+      "path": "src/vs/editor/browser/viewParts/viewLines/viewLines.css",
+      "rust": "src/workbench/renderer/fonts/boxes.rs",
+      "sha256": "bed3ecadfd904b42ee03dbb98b2b73cfc96b48756eed6eca0e46ad22e3ddbd16"
+    },
+    {
+      "path": "src/vs/editor/test/common/viewLayout/viewLineRenderer.test.ts",
+      "rust": "tests/advanced_wrap.rs",
+      "sha256": "c6f6d0205cff7917273b4006e98ca34a0cc0209d6a71d9584e209603e00092a0"
+    },
+    {
+      "path": "src/vs/editor/common/model/indentationGuesser.ts",
+      "rust": "src/editor/indentation.rs",
+      "sha256": "0ada117e4994ccd45e8712fe8332544c5024c0b604f627135e44aea9e227ca3d"
+    },
+    {
+      "path": "src/vs/editor/common/model.ts",
+      "rust": "src/editor/indentation.rs",
+      "sha256": "fc62731e4d009d36eceb90f441fc44dd35986a3f11a4f893c5625ea6735f07f7"
+    },
+    {
+      "path": "src/vs/editor/common/services/modelService.ts",
+      "rust": "src/editor/indentation.rs",
+      "sha256": "cc3ee03009a8e1246dd37013f703c3316be567517d207bf95dd9dccebf9b5080"
+    },
+    {
+      "path": "src/vs/editor/common/core/misc/indentation.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "a4ac04486cfcc5fc56af1418ef370f3ec263d7e3d0d06f13eb9ead44d74cadd7"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursorTypeOperations.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "f9fbd353741c6f08bbc2e37a0bacf44805a7148c6ad7aab02e96e3f841fbb41d"
+    },
+    {
+      "path": "src/vs/editor/common/commands/shiftCommand.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "058f33f0adcc87b7b45d64e4505ec9d16f2ff104c80169deee1580ee93c1ff56"
+    },
+    {
+      "path": "src/vs/editor/common/languages/autoIndent.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "c726b01b231080a6f654d1e6a556c3c0eb03d5c83f9199d78d42cb190714c3db"
+    },
+    {
+      "path": "src/vs/editor/common/languages/enterAction.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "7f4158cd54f2168031da9445456ba2dd8c1ce356ee132ea132c01691c7ba21ff"
+    },
+    {
+      "path": "src/vs/editor/common/languages/supports/indentRules.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "32e78fc6c800576ef74df130b0eb38eef3a0518a60cc424c63c69f213d61bb9d"
+    },
+    {
+      "path": "src/vs/editor/common/languages/supports/indentationLineProcessor.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "4a05c9c69345bc6962678bd415f304dd9085d6f3e9e64e9c5804a8890e164597"
+    },
+    {
+      "path": "src/vs/editor/common/languages/supports/onEnter.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "0bf15e0d1d255a3e0d398caa0ee05bd7ab28215f52a463894e5b0c1924f24bb2"
+    },
+    {
+      "path": "src/vs/editor/common/languages/supports/electricCharacter.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "589079b0bba4c5577d9f88d00b0cdf3efbc0e6380ccaacd583f7daa66facab41"
+    },
+    {
+      "path": "src/vs/editor/contrib/indentation/browser/indentation.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "a60513b8a3db28d672affce8d1f6048b1b2738d27a10e40a1a9818a72c1b162e"
+    },
+    {
+      "path": "src/vs/editor/contrib/indentation/common/indentation.ts",
+      "rust": "src/editor/commands/indentation.rs",
+      "sha256": "94722649bc53ac565f34e7b6af80065028f5a130a597d991397366f8f6cb023c"
+    },
+    {
+      "path": "src/vs/editor/contrib/indentation/test/browser/indentation.test.ts",
+      "rust": "tests/indentation.rs",
+      "sha256": "229cb287ba03fa9126275f2cd4a991d40677993f90db81062dc620396eea8d16"
+    },
+    {
+      "path": "src/vs/editor/contrib/indentation/test/browser/indentationLineProcessor.test.ts",
+      "rust": "tests/indentation.rs",
+      "sha256": "446bfd6f8f003e952a04e05fa12cd439788edf19e8b1dfc55247eb2ad5d060d4"
+    },
+    {
+      "path": "src/vs/editor/test/browser/commands/shiftCommand.test.ts",
+      "rust": "tests/indentation.rs",
+      "sha256": "0c742ab9d59e74c3e29a31e871ddde4f2cdebcac8d5545bf8769ecd3bb5eaade"
+    },
+    {
+      "path": "src/vs/editor/test/common/model/textModel.test.ts",
+      "rust": "tests/indentation.rs",
+      "sha256": "7ecadd74f5469bc973e1d40b9f4d1b9c7199eaecdd777c9d11bce1a331a55f98"
+    },
+    {
+      "path": "src/vs/workbench/browser/parts/editor/editorStatus.ts",
+      "rust": "src/workbench/indentation.rs",
+      "sha256": "31bb9b5dd53d5ba793cf2a53c6a83d183b0fc36593e3deed1b94f7bf99cc0875"
+    },
+    {
+      "path": "extensions/rust/language-configuration.json",
+      "rust": "assets/rust-language.json",
+      "sha256": "543f4d958163e2ec7ca52a1d201bbad3e92fcf35d605505f17905436664a011e"
+    },
+    {
+      "path": "extensions/json/language-configuration.json",
+      "rust": "assets/json-language.json",
+      "sha256": "0963af900927e3398cc4e40a853b4091d23361ef2d3f89f8f663c8219a2fc8ca"
+    },
+    {
+      "path": "src/vs/editor/contrib/indentation/common/indentUtils.ts",
+      "rust": "src/editor/commands/indentation/paste.rs",
+      "sha256": "32e4ef626e248723f4bc5cb7ec95a3c0dc4e6b66459591f201b5ae349c585aa7"
+    },
+    {
+      "path": "src/vs/editor/common/model/textModelTokens.ts",
+      "rust": "src/workbench/syntax.rs",
+      "sha256": "51de38e743ab96052aa1e3bd56c99d7ed316b165cf2f0c55f7a555620aa25e58"
+    },
+    {
+      "path": "src/vs/editor/common/model/tokens/tokenizerSyntaxTokenBackend.ts",
+      "rust": "src/workbench/syntax.rs",
+      "sha256": "4fe354033f398254b1f6c37bef3f3484c4f418fa195bdf61c4f664fe57346fc0"
+    },
+    {
+      "path": "src/vs/editor/common/cursor/cursorAtomicMoveOperations.ts",
+      "rust": "src/editor/navigation.rs",
+      "sha256": "c6a4d914ee61e04f8d6cc89dfafdbdd3d9a2c93830af0bcb2d2399fd45676cb7"
+    },
+    {
+      "path": "src/vs/editor/common/languages/supports/characterPair.ts",
+      "rust": "src/editor/commands/pairs.rs",
+      "sha256": "2a57ecae3a1ddfc28955d46eccaec28c742e8b5d6806f4ff6299efb48e8761a3"
+    },
+    {
+      "path": "src/vs/editor/common/languages/languageConfiguration.ts",
+      "rust": "src/editor/commands/pairs.rs",
+      "sha256": "2f2e42b1a1bc1766d95cd773bf65eab245f96f414e52f51739eab09fdca9ccb4"
+    },
+    {
+      "path": "src/vs/editor/common/commands/surroundSelectionCommand.ts",
+      "rust": "src/editor/commands/pairs.rs",
+      "sha256": "20c6c25cc2a09d1f1ac99c2f4abca6e67627f927af1127cd372039db00777a1d"
+    },
+    {
+      "path": "src/vs/base/test/common/strings.test.ts",
+      "rust": "tests/delete.rs",
+      "sha256": "6bf504c19d47e5393fca5c59cf5f165c61d0356839a339d7016f6bd459c3ac65"
+    },
+    {
+      "path": "src/vs/editor/test/common/controller/cursorAtomicMoveOperations.test.ts",
+      "rust": "tests/delete.rs",
+      "sha256": "cbdaa19512430a6e5ad38b3b34ef73b17d290b59038380e89d62ba4d17782afe"
+    }
+  ],
+  "textMate": {
+    "repository": "https://github.com/microsoft/vscode-textmate",
+    "version": "9.3.2",
+    "commit": "25b68dad91920b1ed79d357534b8c4582f62d80d",
+    "files": [
+      {
+        "path": "src/theme.ts",
+        "sha256": "b7152417abf14689c881afbae9e2fe7c4acd8eaa43c8dc1ed9072e347760589d"
+      },
+      {
+        "path": "src/grammar/grammar.ts",
+        "sha256": "a0c624cc77f8a43cbecbb447ea9a6f4bc9b7a6f597f9b4702f733ae9b5a6be3c"
+      },
+      {
+        "path": "src/encodedTokenAttributes.ts",
+        "sha256": "54bf59d6ba25fffb34706748d72bc37758cffb8c8926f1eadb6bcdcf9c9324cf"
+      },
+      {
+        "path": "src/tests/themes.test.ts",
+        "sha256": "eeb10e5559090fb262d74b090c6086720ac17fade823ed3338d0dc625b784ecb"
+      },
+      {
+        "path": "LICENSE.md",
+        "sha256": "b5cb7ff7859e7d282d98fc43ab081b0dda5dc659dc3385cf65740c759a7e6a6c"
+      }
+    ]
+  },
+  "jsonLanguageService": {
+    "repository": "https://github.com/microsoft/vscode-json-languageservice",
+    "version": "6.0.0-next.4",
+    "commit": "ba54161661e8e73b0ca1ba26c5b6bbf14ecd4f2e",
+    "files": [
+      {
+        "path": "src/services/jsonSelectionRanges.ts",
+        "rust": "src/editor/smart_select/json.rs",
+        "sha256": "dacb8b57d7bb3cb570dfb659010b3a57f399d033a53916b25208aeacadf884fe"
+      },
+      {
+        "path": "src/parser/jsonParser.ts",
+        "rust": "src/editor/smart_select/json.rs",
+        "sha256": "e2c8dd92c22975979b279741c13b3a8682cc45304e098a3e66ea8c9cd2ced6b2"
+      },
+      {
+        "path": "src/test/selectionRanges.test.ts",
+        "rust": "tests/smart_select.rs",
+        "sha256": "e3cc16db622aa358affbb24afe3dc6cad0316eb19dc3947a25109c8247e5f24c"
+      }
+    ],
+    "packageFiles": [
+      {
+        "path": "vscode-json-languageservice/lib/esm/services/jsonSelectionRanges.js",
+        "rust": "src/editor/smart_select/json.rs",
+        "sha256": "0b2f0e4a40c6ff433fb9fef109243c294f7367f87f6b93ada5257fea71ccf96a"
+      },
+      {
+        "path": "vscode-json-languageservice/lib/esm/parser/jsonParser.js",
+        "rust": "src/editor/smart_select/json.rs",
+        "sha256": "af3a2d92bdbaf7c8a306d8e2ef82143452c7a68e72a7e8bdbf3205aa5b873c87"
+      },
+      {
+        "path": "jsonc-parser/lib/esm/impl/scanner.js",
+        "rust": "src/editor/smart_select/json.rs",
+        "sha256": "afdcfd728bf1416c4f7d25a2a27befbd3f9998d0d301e6772f504a455e4a6e16"
+      },
+      {
+        "path": "jsonc-parser/lib/esm/impl/parser.js",
+        "rust": "src/editor/smart_select/json.rs",
+        "sha256": "0e2889746a553214047b7add685a6d17a87d4e5994e89d1321753cd62afdfd3e"
+      }
+    ]
+  },
+  "webView2Loader": {
+    "sdk": "Microsoft.Web.WebView2",
+    "version": "1.0.2903.40",
+    "bindings": "webview2-com-sys 0.34.0",
+    "file": "x64/WebView2LoaderStatic.lib",
+    "sha256": "e738055f2838022230fb0056c09ecff6395cb0138924fcd4f091748b41d12c73"
+  }
+}
