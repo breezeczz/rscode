@@ -296,6 +296,18 @@ impl Tokens {
             .and_then(|d| d.lines.get(line - 1))
             .map_or(&[], |l| &l.spans)
     }
+    pub fn ignored_brackets(
+        &self,
+        id: u64,
+        version: u64,
+        line: usize,
+    ) -> &[std::ops::Range<usize>] {
+        self.docs
+            .get(&id)
+            .filter(|d| d.version == version)
+            .and_then(|d| d.lines.get(line - 1))
+            .map_or(&[], |l| &l.ignored_brackets)
+    }
     pub fn forget_documents(&mut self) {
         self.docs.clear();
     }

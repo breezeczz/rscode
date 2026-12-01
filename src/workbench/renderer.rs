@@ -48,7 +48,7 @@ fn color(c: u32) -> D2D1_COLOR_F {
     }
 }
 mod fonts;
-pub(super) use fonts::{font_runs, RowLayout};
+pub(super) use fonts::{font_runs, RowLayout, TextRun};
 type MinimapCacheKey = (u64, u64, u64, u64, usize, usize, usize, usize);
 pub struct Renderer {
     maps: std::cell::RefCell<std::collections::HashMap<MinimapCacheKey, ID2D1Bitmap>>,

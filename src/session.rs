@@ -23,6 +23,8 @@ pub struct Profile {
     pub side_bar_size: Option<f32>,
     pub panel_size: Option<f32>,
     pub last_workspace: Option<PathBuf>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub recent_workspaces: Vec<PathBuf>,
     pub window: Option<(f32, f32)>,
     pub maximized: bool,
 }

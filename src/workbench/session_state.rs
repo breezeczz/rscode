@@ -34,6 +34,11 @@ impl App {
                     self.size = (w, h);
                 }
                 self.start_maximized = profile.maximized;
+                self.recent_workspaces = profile
+                    .recent_workspaces
+                    .into_iter()
+                    .filter(|p| p.is_dir())
+                    .collect();
                 if paths.is_empty() {
                     self.root = profile
                         .last_workspace
@@ -203,6 +208,7 @@ impl App {
             preview_disabled: self.preview_disabled,
             column_selection: self.column_mode,
             last_workspace: self.root.clone(),
+            recent_workspaces: self.recent_workspaces.clone(),
             window: if maximized {
                 old.window.or(Some(self.size))
             } else {
@@ -524,10 +530,12 @@ impl App {
         self.focus = None;
         self.menu = None;
         self.selection_scope = None;
-        self.root = Some(root);
+        self.root = Some(root.clone());
+        self.record_recent_workspace(&root);
         self.expanded.clear();
         self.side_scroll = 0;
         self.refresh_files();
+        self.sync_fs_watcher();
         self.reload_settings();
         self.load_workspace_state();
     }

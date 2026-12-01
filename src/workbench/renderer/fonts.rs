@@ -62,6 +62,14 @@ pub(in crate::workbench) fn font_runs(
     runs
 }
 impl TextRun {
+    pub(in crate::workbench) fn color_only(start: usize, end: usize, rgb: u32) -> Self {
+        Self {
+            start: start as u32,
+            end: end as u32,
+            color: Some(rgb << 8 | 255),
+            ..Default::default()
+        }
+    }
     pub(in crate::workbench) fn token(
         start: usize,
         end: usize,

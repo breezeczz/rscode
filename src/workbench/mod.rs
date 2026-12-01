@@ -1,10 +1,12 @@
 mod advanced_wrap;
 mod bracket_matching;
 mod edit_pairs;
+mod explorer;
 mod find_decorations;
 mod folding;
 mod indentation;
 mod layout_check;
+mod quick_open;
 mod tab_drag;
 mod tabs;
 mod token_fonts;
@@ -72,6 +74,7 @@ enum Field {
     Exclude,
     Palette,
     StatusPicker,
+    QuickOpen,
 }
 #[derive(Default)]
 struct Input {
@@ -167,7 +170,12 @@ enum Cmd {
     SplitLeft,
     SplitUp,
     Palette,
+    QuickOpen,
+    OpenRecent,
     Explorer,
+    ExplorerNewFile,
+    ExplorerNewFolder,
+    ExplorerRefresh,
     MatchCase,
     Word,
     Regex,
@@ -649,6 +657,17 @@ const BASE_COMMANDS: &[(Cmd, &str, &str)] = &[
         "View: Show Explorer",
         "workbench.view.explorer",
     ),
+    (Cmd::QuickOpen, "Go to File…", "workbench.action.quickOpen"),
+    (
+        Cmd::OpenRecent,
+        "File: Open Recent…",
+        "workbench.action.openRecent",
+    ),
+    (
+        Cmd::ExplorerRefresh,
+        "File: Refresh Explorer",
+        "workbench.files.action.refreshFilesExplorer",
+    ),
 ];
 #[derive(Clone)]
 enum Action {
@@ -679,6 +698,8 @@ enum Action {
     IndentOptions,
     IndentChoice(usize),
     StatusChoice(usize),
+    QuickOpenChoice(usize),
+    ExplorerCmd(explorer::ExplorerCmd),
 }
 struct Line {
     row: usize,
@@ -766,6 +787,7 @@ enum Job {
     Find(u64, usize, u64, Result<Vec<Hit>, String>),
     Project(u64, Result<Preview, String>),
     Format(usize, u64, Result<FormatResult, String>),
+    FsChanged(u64),
 }
 pub fn run(
     paths: Vec<PathBuf>,
@@ -803,6 +825,10 @@ pub fn run(
     let persist = report.is_none() && check.is_none();
     if persist {
         app.initialize_session(user_data, &paths);
+        if let Some(root) = app.root.clone() {
+            app.record_recent_workspace(&root);
+            app.sync_fs_watcher();
+        }
     }
     app.benchmark = report.map(Benchmark::new);
     for p in paths {
@@ -861,6 +887,18 @@ struct App {
     pref_menu: Option<preferences::PreferenceMenu>,
     indent_picker: Option<indentation::Picker>,
     status_picker: Option<status::Picker>,
+    quick_open: Option<quick_open::QuickOpen>,
+    workspace_index: Option<(PathBuf, Vec<PathBuf>)>,
+    recent_workspaces: Vec<PathBuf>,
+    explorer_menu: Option<explorer::ExplorerMenu>,
+    editor_menu: Option<(usize, f32, f32)>,
+    fs_watcher: Option<explorer::FsWatcher>,
+    fs_watch_seq: u64,
+    auto_save: explorer::AutoSave,
+    auto_save_delay: u64,
+    auto_save_due: Option<Instant>,
+    caret_visible: bool,
+    caret_blink_due: Option<Instant>,
     tab_drag: Option<tab_drag::Drag>,
     preview_disabled: bool,
     column_mode: bool,
@@ -946,6 +984,7 @@ impl App {
             Field::Palette,
             Field::Line,
             Field::StatusPicker,
+            Field::QuickOpen,
         ]
         .into_iter()
         .map(|f| (f, Input::default()))
@@ -958,6 +997,18 @@ impl App {
             pref_menu: None,
             indent_picker: None,
             status_picker: None,
+            quick_open: None,
+            workspace_index: None,
+            recent_workspaces: vec![],
+            explorer_menu: None,
+            editor_menu: None,
+            fs_watcher: None,
+            fs_watch_seq: 0,
+            auto_save: explorer::AutoSave::Off,
+            auto_save_delay: 1000,
+            auto_save_due: None,
+            caret_visible: true,
+            caret_blink_due: None,
             preview_disabled: false,
             column_mode: false,
             column_drag: false,
@@ -1137,6 +1188,8 @@ impl App {
     }
     fn focus_group(&mut self, group: usize) {
         if group != self.group {
+            let prev_doc = self.id();
+            self.auto_save_doc_on_focus_change(prev_doc);
             self.remember();
             self.group = group;
             let gid = self.views[group].tabs.id;
@@ -1155,6 +1208,10 @@ impl App {
         self.activate_with(id, false, vec![]);
     }
     fn activate_with(&mut self, id: usize, pinned: bool, inactive: Vec<usize>) {
+        let prev = self.id();
+        if prev != id {
+            self.auto_save_doc_on_focus_change(prev);
+        }
         self.open_tab(
             id,
             crate::editor::group::OpenOptions {
@@ -1229,11 +1286,16 @@ impl App {
         self.preview = None;
         self.pending_search = None;
         self.root = p.canonicalize().ok();
+        if let Some(r) = self.root.clone() {
+            self.record_recent_workspace(&r);
+        }
         self.expanded.clear();
         self.side_scroll = 0;
         self.refresh_files();
+        self.sync_fs_watcher();
     }
     fn refresh_files(&mut self) {
+        self.invalidate_workspace_index();
         fn list(
             dir: &Path,
             depth: usize,
@@ -1698,6 +1760,7 @@ impl App {
     }
     fn track_event(&mut self, id: usize, ev: &crate::editor::model::ContentChanged) {
         self.schedule_checkpoint(Instant::now());
+        self.schedule_auto_save();
         if self.docs[id].as_ref().is_some_and(|d| d.model.dirty()) {
             for v in &mut self.views {
                 if v.tabs.preview == Some(id) {

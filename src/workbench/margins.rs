@@ -61,6 +61,15 @@ impl App {
         });
         self.recovery.hot_exit =
             crate::backup::tracker::HotExit::setting(user["files.hotExit"].as_str());
+        let auto_save_str = workspace["files.autoSave"]
+            .as_str()
+            .or_else(|| user["files.autoSave"].as_str());
+        self.auto_save = explorer::AutoSave::parse(auto_save_str);
+        self.auto_save_delay = workspace["files.autoSaveDelay"]
+            .as_u64()
+            .or_else(|| user["files.autoSaveDelay"].as_u64())
+            .unwrap_or(1000)
+            .clamp(100, 60_000);
         self.tokens
             .configure(crate::editor::theme_customizations::token_rules(
                 &user,

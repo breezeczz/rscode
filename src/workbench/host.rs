@@ -153,6 +153,37 @@ impl App {
             CursorIcon::Default
         }
     }
+    fn reset_caret_blink(&mut self) {
+        self.caret_visible = true;
+        if self.layout_check.is_none() && self.benchmark.is_none() {
+            self.caret_blink_due = Some(Instant::now() + Duration::from_millis(530));
+        }
+    }
+    fn poll_caret_blink(&mut self, now: Instant) -> Option<Instant> {
+        if self.layout_check.is_some()
+            || self.benchmark.is_some()
+            || !self.window.as_ref().is_some_and(Window::has_focus)
+            || self.focus.is_some()
+            || self.selecting
+        {
+            self.caret_visible = true;
+            self.caret_blink_due = None;
+            return None;
+        }
+        let due = self.caret_blink_due.unwrap_or_else(|| {
+            let next = now + Duration::from_millis(530);
+            self.caret_blink_due = Some(next);
+            next
+        });
+        if due > now {
+            return Some(due);
+        }
+        self.caret_visible = !self.caret_visible;
+        let next = now + Duration::from_millis(530);
+        self.caret_blink_due = Some(next);
+        self.redraw();
+        Some(next)
+    }
 }
 impl ApplicationHandler<Job> for App {
     fn about_to_wait(&mut self, event_loop: &ActiveEventLoop) {
@@ -169,6 +200,8 @@ impl ApplicationHandler<Job> for App {
             .chain(self.poll_value_marks(now))
             .chain(self.poll_recovery(now))
             .chain(self.poll_drag_scroll(now))
+            .chain(self.poll_auto_save(now))
+            .chain(self.poll_caret_blink(now))
             .chain(self.pending_search)
             .min();
         event_loop.set_control_flow(next.map_or(
@@ -242,6 +275,7 @@ impl ApplicationHandler<Job> for App {
         match event {
             Job::ValueReplacement(v) => self.receive_value(v),
             Job::SelectionRanges(r) => self.receive_selection_ranges(r),
+            Job::FsChanged(seq) => self.handle_fs_changed(seq),
             Job::BackupProgress => self.backup_progress(),
             Job::TokenFonts(id, key, runs) => self.receive_fonts(id, key, runs),
             Job::BracketMarks(revision, marks) => self.receive_brackets(revision, marks),
@@ -367,7 +401,7 @@ impl ApplicationHandler<Job> for App {
             WindowEvent::DroppedFile(p) => {
                 if p.is_dir() {
                     self.folder(p)
-                } else if let Err(e) = self.open(&p) {
+                } else if let Err(e) = self.open_with(&p, true) {
                     self.notice(e);
                 }
             }
@@ -414,9 +448,13 @@ impl ApplicationHandler<Job> for App {
                 event,
                 is_synthetic: false,
                 ..
-            } => self.keyboard(event),
+            } => {
+                self.reset_caret_blink();
+                self.keyboard(event);
+            }
             WindowEvent::ModifiersChanged(m) => self.mods = m.state(),
             WindowEvent::Ime(Ime::Commit(s)) => {
+                self.reset_caret_blink();
                 self.preedit.clear();
                 self.commit_text(&s);
             }
@@ -444,8 +482,12 @@ impl ApplicationHandler<Job> for App {
                     }
                 }
                 if state == ElementState::Pressed {
+                    self.reset_caret_blink();
                     if button == MouseButton::Right {
                         self.open_tab_menu();
+                        if self.tab_menu.is_none() && !self.open_explorer_menu() {
+                            self.open_editor_menu();
+                        }
                     } else if button == MouseButton::Middle {
                         if let Some((g, line, icon)) = self.fold_target() {
                             self.arm_fold(g, line, icon, true);
@@ -453,7 +495,9 @@ impl ApplicationHandler<Job> for App {
                             self.column_pointer(false);
                         }
                     } else if let Some(dir) = self.edge() {
-                        let _ = w.drag_resize_window(dir);
+                        if let Some(w) = &self.window {
+                            let _ = w.drag_resize_window(dir);
+                        }
                     } else {
                         self.down();
                     }
@@ -476,6 +520,7 @@ impl ApplicationHandler<Job> for App {
             WindowEvent::MouseWheel { delta, .. } => {
                 if let MouseScrollDelta::PixelDelta(delta) = delta {
                     if self.status_picker.is_none()
+                        && self.quick_open.is_none()
                         && !self.mods.shift_key()
                         && delta.y.abs() > delta.x.abs()
                     {
@@ -502,13 +547,25 @@ impl ApplicationHandler<Job> for App {
             }
             WindowEvent::Focused(true) => {
                 self.reload_settings();
+                self.reset_caret_blink();
             }
             WindowEvent::Focused(false) => {
+                if self.auto_save == explorer::AutoSave::OnWindowChange {
+                    self.save_modified_named_docs();
+                }
+                self.caret_visible = true;
+                self.caret_blink_due = None;
                 self.indent_picker = None;
                 self.status_picker = None;
                 if self.focus == Some(Field::StatusPicker) {
                     self.focus = None;
                 }
+                self.quick_open = None;
+                if self.focus == Some(Field::QuickOpen) {
+                    self.focus = None;
+                }
+                self.explorer_menu = None;
+                self.editor_menu = None;
                 self.line_drag = None;
                 self.fold_press = None;
                 self.pref_menu = None;

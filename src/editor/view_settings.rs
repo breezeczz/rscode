@@ -51,6 +51,11 @@ pub struct ViewSettings {
     pub two_cell: bool,
     pub wrap_rules: super::wrapping::LineBreakRules,
     pub wrap_column: usize,
+    pub render_line_highlight: u8,
+    pub indent_guides: bool,
+    pub occurrences_highlight: bool,
+    pub bracket_pair_colorization: bool,
+    pub render_whitespace: u8,
 }
 impl Default for ViewSettings {
     fn default() -> Self {
@@ -87,6 +92,11 @@ impl Default for ViewSettings {
             wrap_rules: Default::default(),
             smart_select: Default::default(),
             wrap_column: 80,
+            render_line_highlight: 2,
+            indent_guides: true,
+            occurrences_highlight: true,
+            bracket_pair_colorization: true,
+            render_whitespace: 1,
         }
     }
 }
@@ -246,6 +256,40 @@ impl ViewSettings {
         }
         if let Some(v) = v.get("editor.foldingMaximumRegions") {
             self.folding.maximum_regions = clamped(v, 5000, 10, 65000) as usize;
+        }
+        if let Some(s) = v["editor.renderLineHighlight"].as_str() {
+            self.render_line_highlight = match s {
+                "none" => 0,
+                "gutter" => 1,
+                "all" => 3,
+                _ => 2,
+            };
+        }
+        if let Some(val) = v
+            .get("editor.guides.indentation")
+            .or_else(|| v["editor.guides"].get("indentation"))
+        {
+            self.indent_guides = boolean(val);
+        }
+        if let Some(val) = v.get("editor.occurrencesHighlight") {
+            self.occurrences_highlight = match val.as_str() {
+                Some("off") => false,
+                Some(_) => true,
+                None => boolean(val),
+            };
+        }
+        if let Some(val) = v
+            .get("editor.bracketPairColorization.enabled")
+            .or_else(|| v["editor.bracketPairColorization"].get("enabled"))
+        {
+            self.bracket_pair_colorization = boolean(val);
+        }
+        if let Some(s) = v["editor.renderWhitespace"].as_str() {
+            self.render_whitespace = match s {
+                "none" => 0,
+                "all" | "boundary" | "trailing" => 2,
+                _ => 1,
+            };
         }
         self.folding.indentation_only = v["editor.foldingStrategy"] == "indentation";
         self.folding.fold_imports = v.get("editor.foldingImportsByDefault").is_some_and(boolean);
@@ -482,5 +526,34 @@ impl WrapIndicator {
             left: column as f32 * halfwidth,
             height,
         })
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::ViewSettings;
+
+    #[test]
+    fn visual_aid_settings_parse_correctly() {
+        let mut s = ViewSettings::default();
+        assert_eq!(s.render_line_highlight, 2);
+        assert!(s.indent_guides);
+        assert!(s.occurrences_highlight);
+        assert!(s.bracket_pair_colorization);
+        assert_eq!(s.render_whitespace, 1);
+
+        let v = serde_json::json!({
+            "editor.renderLineHighlight": "all",
+            "editor.guides.indentation": false,
+            "editor.occurrencesHighlight": "off",
+            "editor.bracketPairColorization.enabled": false,
+            "editor.renderWhitespace": "all"
+        });
+        s.apply(&v);
+        assert_eq!(s.render_line_highlight, 3);
+        assert!(!s.indent_guides);
+        assert!(!s.occurrences_highlight);
+        assert!(!s.bracket_pair_colorization);
+        assert_eq!(s.render_whitespace, 2);
     }
 }

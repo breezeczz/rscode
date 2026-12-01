@@ -29,6 +29,7 @@ pub(super) const MENUS: &[(&str, &[(Cmd, &str)])] = &[
             (Cmd::Close, "Close Editor     Ctrl+W"),
             (Cmd::Exit, "Exit"),
             (Cmd::SaveAll(save::SaveScope::All), "Save All    Ctrl+K S"),
+            (Cmd::OpenRecent, "Open Recent…     Ctrl+R"),
         ],
     ),
     (
@@ -102,6 +103,7 @@ pub(super) const MENUS: &[(&str, &[(Cmd, &str)])] = &[
                 Cmd::Bracket(crate::editor::brackets::Action::Jump),
                 "Go to Bracket    Ctrl+Shift+\\",
             ),
+            (Cmd::QuickOpen, "Go to File…    Ctrl+P"),
         ],
     ),
 ];
@@ -381,6 +383,27 @@ impl App {
                 FG,
                 false,
             );
+            if side == Side::Explorer && self.root.is_some() && side_w >= 145. {
+                let actions = [
+                    (48. + side_w - 68., Cmd::ExplorerNewFile, "+F"),
+                    (48. + side_w - 46., Cmd::ExplorerNewFolder, "+D"),
+                    (48. + side_w - 24., Cmd::ExplorerRefresh, "↻"),
+                ];
+                for (ax, cmd, glyph) in actions {
+                    let ar = rect(ax, 42., 20., 20.);
+                    let hover = ar.hit(self.mouse.0, self.mouse.1);
+                    if hover {
+                        r.rounded(ar, 3., 0x2b2c2d);
+                    }
+                    r.label(
+                        rect(ax + 2., 43., 20., 18.),
+                        glyph,
+                        if hover { 0xf1f1f1 } else { DIM },
+                        true,
+                    );
+                    self.zones.push((ar, Action::Cmd(cmd)));
+                }
+            }
             if side == Side::Explorer {
                 self.draw_explorer(r, side_w, status);
             } else {
@@ -639,6 +662,9 @@ impl App {
         }
         self.draw_indent_picker(r, w);
         self.draw_status_picker(r, w);
+        self.draw_explorer_menu(r, w, h);
+        self.draw_editor_menu(r, w, h);
+        self.draw_quick_open(r, w);
     }
     fn draw_explorer(&mut self, r: &Renderer, w: f32, bottom: f32) {
         if self.root.is_none() {
@@ -1022,6 +1048,41 @@ impl App {
             .margin
             .viewport(model, projection, v.tabs.id, first..=last);
         let cursor_line = buf.position_at(cursors[0].active).line;
+        let pane_active = group == self.group && self.focus.is_none();
+        let occ_word = if settings.occurrences_highlight
+            && pane_active
+            && self.hits.is_empty()
+            && cursors.len() == 1
+        {
+            occurrence_target(buf, &cursors[0])
+        } else {
+            None
+        };
+        let bracket_json = matches!(
+            rscode::languages::canonical_id(doc.language_id()),
+            "json" | "jsonc" | "jsonl"
+        );
+        let mut bracket_stack = if settings.bracket_pair_colorization && !model.large {
+            let first_doc_line = projection.segment(first.min(visible)).line;
+            if first_doc_line > 1 && first_doc_line <= 2000 {
+                self.tokens
+                    .get(model, doc.language_id(), first_doc_line - 1);
+                bracket_depth_before(
+                    buf,
+                    &self.tokens,
+                    model.identity,
+                    model.version,
+                    first_doc_line,
+                    bracket_json,
+                )
+            } else {
+                vec![]
+            }
+        } else {
+            vec![]
+        };
+        let mut bracket_line = 0usize;
+        let mut bracket_colors: Vec<(usize, u32)> = vec![];
         r.clip(body);
         for (row, &relative) in viewport.relative_vertical_offset.iter().enumerate() {
             let view_line = first + row;
@@ -1063,7 +1124,35 @@ impl App {
                     ..Default::default()
                 },
             );
-            let runs = renderer::font_runs(&fragment, spans, &marks, &settings);
+            let mut runs = renderer::font_runs(&fragment, spans, &marks, &settings);
+            if settings.bracket_pair_colorization && !model.large {
+                if line != bracket_line {
+                    let ls = buf.line_start(line);
+                    let le = buf.line_end(line);
+                    let full_units = buf.slice(ls..le);
+                    let ignored = self
+                        .tokens
+                        .ignored_brackets(model.identity, model.version, line);
+                    bracket_colors = bracket_colors_for_line(
+                        &full_units,
+                        ignored,
+                        &mut bracket_stack,
+                        bracket_json,
+                    );
+                    bracket_line = line;
+                }
+                let ls = buf.line_start(line);
+                for &(col, rgb) in &bracket_colors {
+                    let abs = ls + col;
+                    if abs >= from && abs < to {
+                        let a = fragment.local_offset(abs);
+                        let z = fragment.local_offset(abs + 1);
+                        if a < z {
+                            runs.push(renderer::TextRun::color_only(a, z, rgb));
+                        }
+                    }
+                }
+            }
             let Ok(layout) = r.row_layout(&fragment, buf, line, &units, &settings, runs) else {
                 continue;
             };
@@ -1082,8 +1171,9 @@ impl App {
                 };
                 visible_max_cols = visible_max_cols.max(row_cols);
             }
-            let active = group == self.group && self.focus.is_none();
+            let active = pane_active;
             if active
+                && settings.render_line_highlight > 0
                 && model.cursors.iter().any(|c| {
                     c.range().is_empty()
                         && c.active >= from
@@ -1097,7 +1187,12 @@ impl App {
                             == view_line
                 })
             {
-                r.fill(rect(origin, y, map.rect.x - origin, row_height), 0x242526);
+                if settings.render_line_highlight == 1 || settings.render_line_highlight == 3 {
+                    r.fill(rect(b.x, y, origin - b.x, row_height), 0x242526);
+                }
+                if settings.render_line_highlight >= 2 {
+                    r.fill(rect(origin, y, map.rect.x - origin, row_height), 0x242526);
+                }
             }
             let row_index = view_line - first;
             if decorations.folded[row_index] {
@@ -1200,6 +1295,65 @@ impl App {
                 ));
             }
             r.clip(rect(origin, y, map.rect.x - origin, row_height));
+            if settings.indent_guides && !wrapping {
+                let step = model
+                    .indentation
+                    .indent_size
+                    .unwrap_or(model.indentation.tab_size)
+                    .max(1);
+                let indent_cols =
+                    effective_indent_cols(buf, line, model.indentation.tab_size.max(1));
+                let mut col = step;
+                while col < indent_cols {
+                    let gx = origin + (col as f32 - v.left as f32) * v.metrics.space;
+                    if gx >= origin && gx < map.rect.x {
+                        r.fill(rect(gx, y, 1., row_height), 0x2b2d30);
+                    }
+                    col += step;
+                }
+            }
+            if let Some((word, active_range)) = &occ_word {
+                let line_start = buf.line_start(line);
+                let line_end = buf.line_end(line);
+                let has_sel = !cursors[0].range().is_empty();
+                let mut i = 0usize;
+                while i + word.len() <= units.len() {
+                    if units[i..i + word.len()] == word[..] {
+                        let m_start = fragment.model_offset(i);
+                        let m_end = fragment.model_offset(i + word.len());
+                        let left_ok = m_start == line_start
+                            || buf
+                                .slice(m_start - 1..m_start)
+                                .first()
+                                .is_none_or(|&u| !is_word_unit(u));
+                        let right_ok = m_end == line_end
+                            || buf
+                                .slice(m_end..m_end + 1)
+                                .first()
+                                .is_none_or(|&u| !is_word_unit(u));
+                        if left_ok
+                            && right_ok
+                            && !(has_sel
+                                && m_start == active_range.start
+                                && m_end == active_range.end)
+                        {
+                            let xx = layout.point(i);
+                            r.fill_rgba(
+                                rect(
+                                    text_x + xx,
+                                    y,
+                                    (layout.point(i + word.len()) - xx).max(1.),
+                                    row_height,
+                                ),
+                                0x3a3d4199,
+                            );
+                        }
+                        i += word.len();
+                    } else {
+                        i += 1;
+                    }
+                }
+            }
             let highlight = |range: std::ops::Range<usize>, color| {
                 if range.end > from && range.start < to {
                     let a = fragment.local_offset(range.start);
@@ -1239,6 +1393,38 @@ impl App {
             }
             for c in cursors {
                 highlight(c.range(), 0x264f78);
+            }
+            if settings.render_whitespace > 0 {
+                let show_all = settings.render_whitespace >= 2;
+                for (i, &u) in units.iter().enumerate() {
+                    if u != 32 && u != 9 {
+                        continue;
+                    }
+                    let pos = fragment.model_offset(i);
+                    if !show_all
+                        && !cursors.iter().any(|c| {
+                            let rg = c.range();
+                            !rg.is_empty() && pos >= rg.start && pos < rg.end
+                        })
+                    {
+                        continue;
+                    }
+                    let x0 = text_x + layout.point(i);
+                    let x1 = text_x + layout.point(i + 1);
+                    if u == 32 {
+                        r.fill(
+                            rect((x0 + x1) * 0.5 - 1., y + row_height * 0.5 - 1., 2., 2.),
+                            0x505356,
+                        );
+                    } else {
+                        let tw = (x1 - x0 - 4.).max(3.);
+                        r.fill(rect(x0 + 2., y + row_height * 0.5, tw, 1.), 0x505356);
+                        r.fill(
+                            rect(x0 + 2. + tw - 2., y + row_height * 0.5 - 2., 1., 5.),
+                            0x505356,
+                        );
+                    }
+                }
             }
             for &i in &layout.controls {
                 let a = layout.point(i);
@@ -1284,7 +1470,12 @@ impl App {
                             == view_line
                     {
                         let xx = text_x + layout.point(fragment.local_offset(c.active));
-                        r.fill(rect(xx, y, 1.5, row_height), 0xe0e0e0);
+                        if self.caret_visible
+                            || self.layout_check.is_some()
+                            || self.benchmark.is_some()
+                        {
+                            r.fill(rect(xx, y, 1.5, row_height), 0xe0e0e0);
+                        }
                         if !self.preedit.is_empty() {
                             r.fill(rect(xx, y, 170., 20.), 0x282828);
                             r.label(rect(xx, y, 170., 20.), &self.preedit, FG, false);
@@ -1485,4 +1676,214 @@ impl App {
             );
         }
     }
+}
+
+fn is_word_unit(u: u16) -> bool {
+    matches!(u, 48..=57 | 65..=90 | 95 | 97..=122)
+        || (u >= 0x80 && char::from_u32(u as u32).is_some_and(|c| c.is_alphanumeric() || c == '_'))
+}
+
+fn occurrence_target(
+    buf: &crate::editor::piece_tree::PieceTree,
+    c: &Cursor,
+) -> Option<(Vec<u16>, std::ops::Range<usize>)> {
+    let range = c.range();
+    if !range.is_empty() {
+        let len = range.end - range.start;
+        if !(2..=128).contains(&len) {
+            return None;
+        }
+        let line = buf.position_at(range.start).line;
+        let ls = buf.line_start(line);
+        let le = buf.line_end(line);
+        if range.end > le {
+            return None;
+        }
+        let word = buf.slice(range.clone());
+        if !word.iter().all(|&u| is_word_unit(u)) {
+            return None;
+        }
+        let left_ok = range.start == ls
+            || buf
+                .slice(range.start - 1..range.start)
+                .first()
+                .is_none_or(|&u| !is_word_unit(u));
+        let right_ok = range.end == le
+            || buf
+                .slice(range.end..range.end + 1)
+                .first()
+                .is_none_or(|&u| !is_word_unit(u));
+        return (left_ok && right_ok).then_some((word, range));
+    }
+    let pos = buf.position_at(c.active);
+    let ls = buf.line_start(pos.line);
+    let le = buf.line_end(pos.line);
+    if le - ls > 10_000 {
+        return None;
+    }
+    let units = buf.slice(ls..le);
+    let col = c.active.saturating_sub(ls).min(units.len());
+    let anchor = if col < units.len() && is_word_unit(units[col]) {
+        col
+    } else if col > 0 && is_word_unit(units[col - 1]) {
+        col - 1
+    } else {
+        return None;
+    };
+    let mut start = anchor;
+    while start > 0 && is_word_unit(units[start - 1]) {
+        start -= 1;
+    }
+    let mut end = anchor + 1;
+    while end < units.len() && is_word_unit(units[end]) {
+        end += 1;
+    }
+    let len = end - start;
+    if !(2..=128).contains(&len) {
+        return None;
+    }
+    let word = units[start..end].to_vec();
+    if !word.iter().any(|&u| !(48..=57).contains(&u)) {
+        return None;
+    }
+    Some((word, (ls + start)..(ls + end)))
+}
+
+fn leading_indent_cols(
+    buf: &crate::editor::piece_tree::PieceTree,
+    line: usize,
+    tab_size: usize,
+) -> Option<usize> {
+    let ls = buf.line_start(line);
+    let le = buf.line_end(line);
+    let units = buf.slice(ls..le.min(ls + 256));
+    let mut cols = 0usize;
+    for &u in &units {
+        match u {
+            32 => cols += 1,
+            9 => cols += tab_size - (cols % tab_size),
+            _ => return Some(cols),
+        }
+    }
+    None
+}
+
+fn effective_indent_cols(
+    buf: &crate::editor::piece_tree::PieceTree,
+    line: usize,
+    tab_size: usize,
+) -> usize {
+    if let Some(cols) = leading_indent_cols(buf, line, tab_size) {
+        return cols;
+    }
+    let total = buf.line_count();
+    let mut next = 0usize;
+    for l in (line + 1)..=(line + 8).min(total) {
+        if let Some(c) = leading_indent_cols(buf, l, tab_size) {
+            next = c;
+            break;
+        }
+    }
+    if next == 0 {
+        return 0;
+    }
+    let mut prev = 0usize;
+    for l in (line.saturating_sub(8).max(1)..line).rev() {
+        if let Some(c) = leading_indent_cols(buf, l, tab_size) {
+            prev = c;
+            break;
+        }
+    }
+    prev.min(next)
+}
+
+const BRACKET_PALETTE: [u32; 3] = [0xffd700, 0xda70d6, 0x179fff];
+const BRACKET_UNMATCHED: u32 = 0xf44747;
+
+fn bracket_close_for(open: u16) -> u16 {
+    match open {
+        40 => 41,
+        91 => 93,
+        123 => 125,
+        _ => 0,
+    }
+}
+
+fn bracket_depth_before(
+    buf: &crate::editor::piece_tree::PieceTree,
+    tokens: &syntax::Tokens,
+    id: u64,
+    version: u64,
+    first_line: usize,
+    json: bool,
+) -> Vec<u16> {
+    let mut stack = Vec::new();
+    for line in 1..first_line {
+        let ls = buf.line_start(line);
+        let le = buf.line_end(line);
+        if le - ls > 20_000 {
+            continue;
+        }
+        let units = buf.slice(ls..le);
+        let mut ignored = tokens.ignored_brackets(id, version, line);
+        for (i, &u) in units.iter().enumerate() {
+            if !matches!(u, 40 | 41 | 91 | 93 | 123 | 125) || (json && matches!(u, 40 | 41)) {
+                continue;
+            }
+            while ignored.first().is_some_and(|r| r.end <= i) {
+                ignored = &ignored[1..];
+            }
+            if ignored.first().is_some_and(|r| r.contains(&i)) {
+                continue;
+            }
+            match u {
+                40 | 91 | 123 => stack.push(u),
+                41 | 93 | 125 => {
+                    if stack.last().is_some_and(|&o| bracket_close_for(o) == u) {
+                        stack.pop();
+                    }
+                }
+                _ => {}
+            }
+        }
+    }
+    stack
+}
+
+fn bracket_colors_for_line(
+    units: &[u16],
+    mut ignored: &[std::ops::Range<usize>],
+    stack: &mut Vec<u16>,
+    json: bool,
+) -> Vec<(usize, u32)> {
+    let mut out = Vec::new();
+    for (i, &u) in units.iter().enumerate() {
+        if !matches!(u, 40 | 41 | 91 | 93 | 123 | 125) || (json && matches!(u, 40 | 41)) {
+            continue;
+        }
+        while ignored.first().is_some_and(|r| r.end <= i) {
+            ignored = &ignored[1..];
+        }
+        if ignored.first().is_some_and(|r| r.contains(&i)) {
+            continue;
+        }
+        match u {
+            40 | 91 | 123 => {
+                let color = BRACKET_PALETTE[stack.len() % BRACKET_PALETTE.len()];
+                stack.push(u);
+                out.push((i, color));
+            }
+            41 | 93 | 125 => {
+                if stack.last().is_some_and(|&o| bracket_close_for(o) == u) {
+                    stack.pop();
+                    let color = BRACKET_PALETTE[stack.len() % BRACKET_PALETTE.len()];
+                    out.push((i, color));
+                } else {
+                    out.push((i, BRACKET_UNMATCHED));
+                }
+            }
+            _ => {}
+        }
+    }
+    out
 }

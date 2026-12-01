@@ -4,6 +4,8 @@ impl App {
     pub(super) fn command(&mut self, cmd: Cmd) {
         self.menu = None;
         self.tab_menu = None;
+        self.explorer_menu = None;
+        self.editor_menu = None;
         self.pref_menu = None;
         self.indent_picker = None;
         let keep_status = self.focus == Some(Field::StatusPicker)
@@ -11,6 +13,14 @@ impl App {
         if !keep_status {
             self.status_picker = None;
             if self.focus == Some(Field::StatusPicker) {
+                self.focus = None;
+            }
+        }
+        let keep_quick = self.focus == Some(Field::QuickOpen)
+            && matches!(cmd, Cmd::Copy | Cmd::Cut | Cmd::Paste | Cmd::All);
+        if !keep_quick {
+            self.quick_open = None;
+            if self.focus == Some(Field::QuickOpen) {
                 self.focus = None;
             }
         }
@@ -331,6 +341,22 @@ impl App {
                     .unwrap()
                     .set(String::new());
             }
+            Cmd::QuickOpen => self.open_quick_open(quick_open::QuickKind::Files),
+            Cmd::OpenRecent => self.open_quick_open(quick_open::QuickKind::Recent),
+            Cmd::ExplorerNewFile => {
+                if let Some(root) = self.root.clone() {
+                    self.open_quick_open(quick_open::QuickKind::NewFile(root));
+                }
+            }
+            Cmd::ExplorerNewFolder => {
+                if let Some(root) = self.root.clone() {
+                    self.open_quick_open(quick_open::QuickKind::NewFolder(root));
+                }
+            }
+            Cmd::ExplorerRefresh => {
+                self.refresh_files();
+                self.notice("Refreshed Explorer".into());
+            }
             Cmd::Explorer => {
                 self.side = Some(Side::Explorer);
                 self.last_side = Side::Explorer;
@@ -407,6 +433,10 @@ impl App {
                 self.sync_status_picker_filter();
                 return;
             }
+            if f == Field::QuickOpen {
+                self.sync_quick_open_filter();
+                return;
+            }
             if self.widget && f == Field::Query {
                 self.find();
             }
@@ -470,7 +500,10 @@ impl App {
             return;
         }
 
-        if self.indent_picker_key(&event) || self.status_picker_key(&event) {
+        if self.indent_picker_key(&event)
+            || self.status_picker_key(&event)
+            || self.quick_open_key(&event)
+        {
             return;
         }
         let ctrl = self.mods.control_key();
@@ -699,6 +732,8 @@ impl App {
                 (true, "f") => Some(Cmd::ProjectFind),
                 (true, "h") => Some(Cmd::ProjectReplace),
                 (true, "p") => Some(Cmd::Palette),
+                (false, "p") => Some(Cmd::QuickOpen),
+                (false, "r") => Some(Cmd::OpenRecent),
                 (_, "g") => Some(Cmd::GoLine),
                 (_, "l") => Some(Cmd::SelectLine),
                 (true, "s") => Some(Cmd::SaveAs),
@@ -747,6 +782,8 @@ impl App {
                     self.widget = false;
                     self.menu = None;
                     self.tab_menu = None;
+                    self.explorer_menu = None;
+                    self.editor_menu = None;
                     self.pref_menu = None;
                     self.focus = None;
                     self.selection_scope = None;
@@ -957,6 +994,19 @@ impl App {
                     self.focus = None;
                 }
             }
+            if !matches!(
+                a,
+                Action::QuickOpenChoice(_) | Action::Field(Field::QuickOpen)
+            ) {
+                self.quick_open = None;
+                if self.focus == Some(Field::QuickOpen) {
+                    self.focus = None;
+                }
+            }
+            if !matches!(a, Action::ExplorerCmd(_)) {
+                self.explorer_menu = None;
+            }
+            self.editor_menu = None;
             if !matches!(a, Action::PreferenceChoice(_)) {
                 self.pref_menu = None;
             }
@@ -964,6 +1014,8 @@ impl App {
                 Action::IndentOptions => self.open_indent_picker(None),
                 Action::IndentChoice(i) => self.accept_indent_choice(i),
                 Action::StatusChoice(i) => self.accept_status_choice(i),
+                Action::QuickOpenChoice(i) => self.accept_quick_open(Some(i)),
+                Action::ExplorerCmd(cmd) => self.run_explorer_cmd(cmd),
                 Action::MarginRow(g, row) => self.margin_down(g, row),
                 Action::PreferenceChoice(i) => self.choose_preference(i),
                 Action::FoldGutter(g, line) | Action::FoldPlaceholder(g, line) => {
@@ -1090,10 +1142,17 @@ impl App {
             return;
         }
         self.menu = None;
+        self.tab_menu = None;
+        self.explorer_menu = None;
+        self.editor_menu = None;
         self.pref_menu = None;
         self.indent_picker = None;
         self.status_picker = None;
         if self.focus == Some(Field::StatusPicker) {
+            self.focus = None;
+        }
+        self.quick_open = None;
+        if self.focus == Some(Field::QuickOpen) {
             self.focus = None;
         }
         self.palette = false;
@@ -1325,7 +1384,7 @@ impl App {
         }
     }
     pub(super) fn scroll(&mut self, dx: f32, dy: f32) {
-        if self.scroll_status_picker(dy) {
+        if self.scroll_status_picker(dy) || self.scroll_quick_open(dy) {
             return;
         }
         if let Some(g) = self.panes.iter().position(|r| {
